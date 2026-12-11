@@ -1,10 +1,12 @@
 <!DOCTYPE html>
 <html lang="id" class="scroll-smooth">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Demo &amp; Fitur Lengkap — POS SIGER PRO | IDNACODE-DEV</title>
-  <meta name="description" content="Tonton video demo, lihat screenshot asli, dan pelajari daftar fitur lengkap POS SIGER PRO: Kasir cepat, Multi-Satuan, Harga Level, Kasbon WA, Dashboard Grafik, dan Kasir Tablet LAN." />
+  <meta name="description"
+    content="Tonton video demo, lihat screenshot asli, dan pelajari daftar fitur lengkap POS SIGER PRO: Kasir cepat, Multi-Satuan, Harga Level, Kasbon WA, Dashboard Grafik, dan Kasir Tablet LAN." />
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;600;700&display=swap');
@@ -14,32 +16,38 @@
       color: #0F172A;
       background-color: #FFFFFF;
     }
+
     .font-mono-tech {
       font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
       font-variant-numeric: tabular-nums;
     }
+
     .grid-bg {
       background-image:
         linear-gradient(to right, rgba(15, 23, 42, 0.04) 1px, transparent 1px),
         linear-gradient(to bottom, rgba(15, 23, 42, 0.04) 1px, transparent 1px);
       background-size: 36px 36px;
     }
+
     .tab-btn-active {
       background-color: #0B192C;
       color: #FFFFFF;
       border-color: #0B192C;
     }
+
     .tab-btn-idle {
       background-color: #FFFFFF;
       color: #334155;
       border-color: #CBD5E1;
     }
+
     .tab-btn-idle:hover {
       border-color: #0F172A;
       color: #0F172A;
     }
   </style>
 </head>
+
 <body class="antialiased overflow-x-hidden selection:bg-blue-700 selection:text-white">
 
   <!-- ==================== STICKY NAVBAR ==================== -->
@@ -63,18 +71,13 @@
       </nav>
 
       <div class="flex items-center space-x-2">
-        <a
-          href="index.html#paket"
-          class="hidden sm:inline-flex items-center px-3.5 py-2 text-xs font-bold text-slate-800 border border-slate-300 hover:border-slate-900 transition-colors"
-        >
+        <a href="index.html#paket"
+          class="hidden sm:inline-flex items-center px-3.5 py-2 text-xs font-bold text-slate-800 border border-slate-300 hover:border-slate-900 transition-colors">
           LIHAT PAKET
         </a>
-        <a
-          href="https://wa.me/6285709560357?text=Halo%20Mas%20Andi%20IDNACODE-DEV%2C%20saya%20sudah%20lihat%20halaman%20Demo%20%26%20Fitur%20POS%20SIGER%20PRO%20dan%20ingin%20konsultasi."
-          target="_blank"
-          rel="noopener noreferrer"
-          class="inline-flex items-center space-x-1.5 px-3 sm:px-4 py-2 bg-blue-700 hover:bg-blue-800 text-white text-xs font-bold border border-blue-700 transition-colors"
-        >
+        <a href="https://wa.me/6285709560357?text=Halo%20Mas%20Andi%20IDNACODE-DEV%2C%20saya%20sudah%20lihat%20halaman%20Demo%20%26%20Fitur%20POS%20SIGER%20PRO%20dan%20ingin%20konsultasi."
+          target="_blank" rel="noopener noreferrer"
+          class="inline-flex items-center space-x-1.5 px-3 sm:px-4 py-2 bg-blue-700 hover:bg-blue-800 text-white text-xs font-bold border border-blue-700 transition-colors">
           <span class="hidden sm:inline">KONSULTASI WA</span>
           <span class="sm:hidden">WA</span>
           <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
@@ -82,19 +85,16 @@
             <polyline points="7 7 17 7 17 17"></polyline>
           </svg>
         </a>
-        <button
-          id="mobile-menu-btn"
-          type="button"
-          aria-label="Buka Menu Navigasi"
-          aria-expanded="false"
-          class="md:hidden inline-flex items-center justify-center w-9 h-9 border border-slate-300 bg-white text-slate-800 hover:border-slate-900 transition-colors"
-        >
-          <svg id="icon-menu-open" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+        <button id="mobile-menu-btn" type="button" aria-label="Buka Menu Navigasi" aria-expanded="false"
+          class="md:hidden inline-flex items-center justify-center w-9 h-9 border border-slate-300 bg-white text-slate-800 hover:border-slate-900 transition-colors">
+          <svg id="icon-menu-open" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2.2">
             <line x1="4" y1="7" x2="20" y2="7"></line>
             <line x1="4" y1="12" x2="20" y2="12"></line>
             <line x1="4" y1="17" x2="20" y2="17"></line>
           </svg>
-          <svg id="icon-menu-close" class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+          <svg id="icon-menu-close" class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2.2">
             <line x1="6" y1="6" x2="18" y2="18"></line>
             <line x1="18" y1="6" x2="6" y2="18"></line>
           </svg>
@@ -103,7 +103,8 @@
     </div>
 
     <!-- Mobile Quick Bar (selalu tampil di HP) -->
-    <div class="md:hidden border-t border-slate-200 bg-slate-50 px-4 py-2 flex items-center justify-between gap-3 overflow-x-auto whitespace-nowrap text-[11px] font-bold text-slate-700">
+    <div
+      class="md:hidden border-t border-slate-200 bg-slate-50 px-4 py-2 flex items-center justify-between gap-3 overflow-x-auto whitespace-nowrap text-[11px] font-bold text-slate-700">
       <a href="index.html" class="hover:text-slate-950">Beranda</a>
       <a href="demo.html" class="text-blue-700 font-black">Demo &amp; Fitur</a>
       <a href="index.html#paket" class="hover:text-slate-950">Paket Harga</a>
@@ -129,7 +130,8 @@
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
         <!-- Left Copy -->
         <div class="lg:col-span-5 space-y-5">
-          <div class="inline-flex items-center space-x-2 border border-slate-300 bg-white px-3 py-1 text-[11px] font-mono-tech font-bold text-slate-700">
+          <div
+            class="inline-flex items-center space-x-2 border border-slate-300 bg-white px-3 py-1 text-[11px] font-mono-tech font-bold text-slate-700">
             <span class="w-2 h-2 bg-blue-600"></span>
             <span>TOUR SOFTWARE ASLI · TANPA MOCKUP PALSU</span>
           </div>
@@ -139,7 +141,8 @@
           </h1>
 
           <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
-            Lihat langsung kecepatan transaksi kasir, manajemen multi-satuan, harga level grosir, pencatatan kasbon dengan tagih WhatsApp, hingga operasional kasir tambahan di Tablet/HP lewat jaringan Wi-Fi lokal.
+            Lihat langsung kecepatan transaksi kasir, manajemen multi-satuan, harga level grosir, pencatatan kasbon
+            dengan tagih WhatsApp, hingga operasional kasir tambahan di Tablet/HP lewat jaringan Wi-Fi lokal.
           </p>
 
           <!-- Video Chapters Overview -->
@@ -166,18 +169,13 @@
           </div>
 
           <div class="flex flex-wrap items-center gap-3 pt-1">
-            <a
-              href="https://wa.me/6285709560357?text=Halo%20Mas%20Andi%20IDNACODE-DEV%2C%20saya%20ingin%20minta%20jadwal%20Live%20Demo%20POS%20SIGER%20PRO."
-              target="_blank"
-              rel="noopener noreferrer"
-              class="px-5 py-3 bg-slate-950 hover:bg-blue-700 text-white text-xs font-bold tracking-wide border border-slate-950 hover:border-blue-700 transition-colors"
-            >
+            <a href="https://wa.me/6285709560357?text=Halo%20Mas%20Andi%20IDNACODE-DEV%2C%20saya%20ingin%20minta%20jadwal%20Live%20Demo%20POS%20SIGER%20PRO."
+              target="_blank" rel="noopener noreferrer"
+              class="px-5 py-3 bg-slate-950 hover:bg-blue-700 text-white text-xs font-bold tracking-wide border border-slate-950 hover:border-blue-700 transition-colors">
               JADWALKAN LIVE DEMO WA
             </a>
-            <a
-              href="#galeri-ui"
-              class="px-5 py-3 bg-white hover:bg-slate-50 text-slate-900 text-xs font-bold tracking-wide border border-slate-300 hover:border-slate-900 transition-colors"
-            >
+            <a href="#galeri-ui"
+              class="px-5 py-3 bg-white hover:bg-slate-50 text-slate-900 text-xs font-bold tracking-wide border border-slate-300 hover:border-slate-900 transition-colors">
               LIHAT SCREENSHOT APLIKASI
             </a>
           </div>
@@ -187,7 +185,8 @@
         <div class="lg:col-span-7">
           <div class="bg-[#0B192C] border-2 border-slate-800 shadow-2xl">
             <!-- Window Top Bar -->
-            <div class="h-9 bg-slate-950 border-b border-slate-800 px-3.5 flex items-center justify-between text-[11px] font-mono-tech">
+            <div
+              class="h-9 bg-slate-950 border-b border-slate-800 px-3.5 flex items-center justify-between text-[11px] font-mono-tech">
               <div class="flex items-center space-x-2">
                 <span class="w-2 h-2 bg-emerald-500"></span>
                 <span class="text-slate-200 font-bold">VIDEO DEMO RESMI · POS SIGER PRO</span>
@@ -198,27 +197,24 @@
             <!-- 16:9 Responsive Video Slot -->
             <div id="video-slot-container" class="relative aspect-video bg-slate-950 overflow-hidden">
               <!-- Fallback Cover (otomatis terganti iframe YouTube jika DEMO_VIDEO_YOUTUBE_ID diisi) -->
-              <img
-                src="./assets/guide/bab4_step1_scan_keranjang.png"
-                alt="Preview Layar Kasir POS SIGER PRO"
-                class="w-full h-full object-cover opacity-45"
-              />
+              <img src="./assets/guide/bab4_step1_scan_keranjang.png" alt="Preview Layar Kasir POS SIGER PRO"
+                class="w-full h-full object-cover opacity-45" />
               <div class="absolute inset-0 bg-slate-950/55 flex flex-col items-center justify-center p-6 text-center">
-                <a
-                  href="https://wa.me/6285709560357?text=Halo%20Mas%20Andi%20IDNACODE-DEV%2C%20boleh%20kirimkan%20video%20demo%20POS%20SIGER%20PRO%3F"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="group inline-flex items-center space-x-3 px-6 py-3.5 bg-blue-600 hover:bg-blue-500 text-white border border-blue-400 transition-colors shadow-lg"
-                >
+                <a href="https://wa.me/6285709560357?text=Halo%20Mas%20Andi%20IDNACODE-DEV%2C%20boleh%20kirimkan%20video%20demo%20POS%20SIGER%20PRO%3F"
+                  target="_blank" rel="noopener noreferrer"
+                  class="group inline-flex items-center space-x-3 px-6 py-3.5 bg-blue-600 hover:bg-blue-500 text-white border border-blue-400 transition-colors shadow-lg">
                   <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
                     <polygon points="6 4 20 12 6 20 6 4"></polygon>
                   </svg>
-                  <span class="text-xs sm:text-sm font-black tracking-wide uppercase">Minta Kirim Video Demo via WA</span>
+                  <span class="text-xs sm:text-sm font-black tracking-wide uppercase">Minta Kirim Video Demo via
+                    WA</span>
                 </a>
                 <p class="mt-3 text-xs text-slate-300 max-w-md">
-                  Video demo berdurasi singkat sedang diperbarui ke tampilan versi terbaru. Klik tombol di atas untuk langsung terima video demo atau jadwal demo live 10 menit via WA.
+                  Video demo berdurasi singkat sedang diperbarui ke tampilan versi terbaru. Klik tombol di atas untuk
+                  langsung terima video demo atau jadwal demo live 10 menit via WA.
                 </p>
-                <div class="mt-4 inline-flex items-center space-x-2 px-2.5 py-1 bg-slate-900/90 border border-slate-700 font-mono-tech text-[10px] text-emerald-400">
+                <div
+                  class="mt-4 inline-flex items-center space-x-2 px-2.5 py-1 bg-slate-900/90 border border-slate-700 font-mono-tech text-[10px] text-emerald-400">
                   <span>SLOT EMBED YOUTUBE SIAP PAKAI</span>
                   <span class="text-slate-500">|</span>
                   <span class="text-slate-300">WA: 0857-0956-0357</span>
@@ -227,7 +223,8 @@
             </div>
 
             <!-- Video Footer Strip -->
-            <div class="bg-slate-950 border-t border-slate-800 px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono-tech text-slate-400">
+            <div
+              class="bg-slate-950 border-t border-slate-800 px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono-tech text-slate-400">
               <span>ENGINE: RUST NATIVE + SQLITE WAL</span>
               <span class="text-emerald-400 font-bold">BELI PUTUS · TANPA BIAYA BULANAN</span>
             </div>
@@ -249,22 +246,27 @@
             Intip Setiap Layar POS SIGER PRO
           </h2>
           <p class="text-sm text-slate-600 mt-1.5 max-w-2xl">
-            Desain tegas, kontras tinggi, nyaman dipakai berjam-jam di toko. Klik gambar mana saja untuk memperbesar tampilan penuh.
+            Desain tegas, kontras tinggi, nyaman dipakai berjam-jam di toko. Klik gambar mana saja untuk memperbesar
+            tampilan penuh.
           </p>
         </div>
 
         <!-- Category Tabs -->
         <div id="gallery-tabs" class="flex flex-wrap gap-2" role="tablist">
-          <button type="button" data-cat="kasir" class="tab-btn tab-btn-active px-3.5 py-2 text-xs font-bold border transition-colors">
+          <button type="button" data-cat="kasir"
+            class="tab-btn tab-btn-active px-3.5 py-2 text-xs font-bold border transition-colors">
             1. LAYAR KASIR
           </button>
-          <button type="button" data-cat="produk" class="tab-btn tab-btn-idle px-3.5 py-2 text-xs font-bold border transition-colors">
+          <button type="button" data-cat="produk"
+            class="tab-btn tab-btn-idle px-3.5 py-2 text-xs font-bold border transition-colors">
             2. PRODUK &amp; HARGA
           </button>
-          <button type="button" data-cat="laporan" class="tab-btn tab-btn-idle px-3.5 py-2 text-xs font-bold border transition-colors">
+          <button type="button" data-cat="laporan"
+            class="tab-btn tab-btn-idle px-3.5 py-2 text-xs font-bold border transition-colors">
             3. STOK, PROMO &amp; LABA
           </button>
-          <button type="button" data-cat="sistem" class="tab-btn tab-btn-idle px-3.5 py-2 text-xs font-bold border transition-colors">
+          <button type="button" data-cat="sistem"
+            class="tab-btn tab-btn-idle px-3.5 py-2 text-xs font-bold border transition-colors">
             4. HARDWARE, LAN &amp; BACKUP
           </button>
         </div>
@@ -286,7 +288,8 @@
           Semua yang Dibutuhkan Toko Modern dalam Satu Aplikasi
         </h2>
         <p class="text-sm text-slate-600 mt-2">
-          Bukan sekadar mesin hitung struk. POS SIGER PRO mencakup kontrol stok, multi-harga grosir, piutang kasbon, grafik analisa owner, hingga kasir multi-perangkat via Wi-Fi lokal.
+          Bukan sekadar mesin hitung struk. POS SIGER PRO mencakup kontrol stok, multi-harga grosir, piutang kasbon,
+          grafik analisa owner, hingga kasir multi-perangkat via Wi-Fi lokal.
         </p>
       </div>
 
@@ -295,15 +298,28 @@
         <div class="border border-slate-200 bg-white p-6 flex flex-col">
           <div class="flex items-center justify-between pb-3 mb-4 border-b border-slate-200">
             <span class="font-mono-tech text-[11px] font-bold text-blue-700">01 / KASIR</span>
-            <span class="font-mono-tech text-[10px] px-2 py-0.5 bg-slate-100 text-slate-700 font-bold">KEYBOARD-FIRST</span>
+            <span
+              class="font-mono-tech text-[10px] px-2 py-0.5 bg-slate-100 text-slate-700 font-bold">KEYBOARD-FIRST</span>
           </div>
           <h3 class="font-black text-base text-slate-950 mb-3">Operasional Kasir Super Cepat</h3>
           <ul class="space-y-2 text-xs text-slate-600 leading-relaxed flex-1">
-            <li class="flex items-start gap-2"><span class="text-emerald-600 font-mono-tech font-bold">[+]</span><span>100% bisa dioperasikan via keyboard shortcut (<code class="font-mono-tech text-slate-800">F1–F12</code>, <code class="font-mono-tech text-slate-800">Alt+L</code>, <code class="font-mono-tech text-slate-800">End</code>).</span></li>
-            <li class="flex items-start gap-2"><span class="text-emerald-600 font-mono-tech font-bold">[+]</span><span>Support barcode 1D/2D, input cepat desimal/timbangan (misal <code class="font-mono-tech text-slate-800">0.25*jeruk</code>).</span></li>
-            <li class="flex items-start gap-2"><span class="text-emerald-600 font-mono-tech font-bold">[+]</span><span><strong>Hold &amp; Recall Struk</strong> untuk pelanggan yang masih ambil tambahan barang.</span></li>
-            <li class="flex items-start gap-2"><span class="text-emerald-600 font-mono-tech font-bold">[+]</span><span><strong>Customer Display (Layar Pembeli)</strong> sinkron otomatis ke monitor kedua.</span></li>
-            <li class="flex items-start gap-2"><span class="text-emerald-600 font-mono-tech font-bold">[+]</span><span>Multi-metode pembayaran: Tunai, QRIS, Transfer Bank, Debit, dan Kasbon.</span></li>
+            <li class="flex items-start gap-2"><span
+                class="text-emerald-600 font-mono-tech font-bold">[+]</span><span>100% bisa dioperasikan via keyboard
+                shortcut (<code class="font-mono-tech text-slate-800">F1–F12</code>, <code
+                  class="font-mono-tech text-slate-800">Alt+L</code>, <code
+                  class="font-mono-tech text-slate-800">End</code>).</span></li>
+            <li class="flex items-start gap-2"><span
+                class="text-emerald-600 font-mono-tech font-bold">[+]</span><span>Support barcode 1D/2D, input cepat
+                desimal/timbangan (misal <code class="font-mono-tech text-slate-800">0.25*jeruk</code>).</span></li>
+            <li class="flex items-start gap-2"><span
+                class="text-emerald-600 font-mono-tech font-bold">[+]</span><span><strong>Hold &amp; Recall
+                  Struk</strong> untuk pelanggan yang masih ambil tambahan barang.</span></li>
+            <li class="flex items-start gap-2"><span
+                class="text-emerald-600 font-mono-tech font-bold">[+]</span><span><strong>Customer Display (Layar
+                  Pembeli)</strong> sinkron otomatis ke monitor kedua.</span></li>
+            <li class="flex items-start gap-2"><span
+                class="text-emerald-600 font-mono-tech font-bold">[+]</span><span>Multi-metode pembayaran: Tunai, QRIS,
+                Transfer Bank, Debit, dan Kasbon.</span></li>
           </ul>
         </div>
 
@@ -311,14 +327,27 @@
         <div class="border border-slate-200 bg-white p-6 flex flex-col">
           <div class="flex items-center justify-between pb-3 mb-4 border-b border-slate-200">
             <span class="font-mono-tech text-[11px] font-bold text-blue-700">02 / KATALOG</span>
-            <span class="font-mono-tech text-[10px] px-2 py-0.5 bg-slate-100 text-slate-700 font-bold">ECERAN &amp; GROSIR</span>
+            <span class="font-mono-tech text-[10px] px-2 py-0.5 bg-slate-100 text-slate-700 font-bold">ECERAN &amp;
+              GROSIR</span>
           </div>
           <h3 class="font-black text-base text-slate-950 mb-3">Multi-Satuan &amp; Harga Level</h3>
           <ul class="space-y-2 text-xs text-slate-600 leading-relaxed flex-1">
-            <li class="flex items-start gap-2"><span class="text-emerald-600 font-mono-tech font-bold">[+]</span><span><strong>Multi-Satuan &amp; Multi-Barcode</strong>: 1 barang bisa punya PCS, Lusin, dan Karton/Box dengan konversi stok otomatis.</span></li>
-            <li class="flex items-start gap-2"><span class="text-emerald-600 font-mono-tech font-bold">[+]</span><span><strong>Harga Level Pelanggan</strong> (<code class="font-mono-tech text-slate-800">RESELLER</code>, <code class="font-mono-tech text-slate-800">GROSIR</code>, <code class="font-mono-tech text-slate-800">MEMBER</code>, <code class="font-mono-tech text-slate-800">ONLINE</code>) ganti harga 1 tombol di kasir.</span></li>
-            <li class="flex items-start gap-2"><span class="text-emerald-600 font-mono-tech font-bold">[+]</span><span><strong>Harga Grosir Bertingkat (Qty Tier)</strong> otomatis turun harga saat beli banyak.</span></li>
-            <li class="flex items-start gap-2"><span class="text-emerald-600 font-mono-tech font-bold">[+]</span><span><strong>Mode Input Cepat</strong>, Import Excel massal, dan Cetak Label Harga &amp; Barcode Rak.</span></li>
+            <li class="flex items-start gap-2"><span
+                class="text-emerald-600 font-mono-tech font-bold">[+]</span><span><strong>Multi-Satuan &amp;
+                  Multi-Barcode</strong>: 1 barang bisa punya PCS, Lusin, dan Karton/Box dengan konversi stok
+                otomatis.</span></li>
+            <li class="flex items-start gap-2"><span
+                class="text-emerald-600 font-mono-tech font-bold">[+]</span><span><strong>Harga Level Pelanggan</strong>
+                (<code class="font-mono-tech text-slate-800">RESELLER</code>, <code
+                  class="font-mono-tech text-slate-800">GROSIR</code>, <code
+                  class="font-mono-tech text-slate-800">MEMBER</code>, <code
+                  class="font-mono-tech text-slate-800">ONLINE</code>) ganti harga 1 tombol di kasir.</span></li>
+            <li class="flex items-start gap-2"><span
+                class="text-emerald-600 font-mono-tech font-bold">[+]</span><span><strong>Harga Grosir Bertingkat (Qty
+                  Tier)</strong> otomatis turun harga saat beli banyak.</span></li>
+            <li class="flex items-start gap-2"><span
+                class="text-emerald-600 font-mono-tech font-bold">[+]</span><span><strong>Mode Input Cepat</strong>,
+                Import Excel massal, dan Cetak Label Harga &amp; Barcode Rak.</span></li>
           </ul>
         </div>
 
@@ -330,10 +359,19 @@
           </div>
           <h3 class="font-black text-base text-slate-950 mb-3">Kasbon Pelanggan &amp; Promo Otomatis</h3>
           <ul class="space-y-2 text-xs text-slate-600 leading-relaxed flex-1">
-            <li class="flex items-start gap-2"><span class="text-emerald-600 font-mono-tech font-bold">[+]</span><span><strong>Sistem Kasbon / Piutang</strong> langsung dari layar pembayaran (<code class="font-mono-tech text-slate-800">[F6]</code>) lengkap dengan DP &amp; jatuh tempo.</span></li>
-            <li class="flex items-start gap-2"><span class="text-emerald-600 font-mono-tech font-bold">[+]</span><span>Catat cicilan pelunasan yang otomatis tercatat sebagai kas masuk di Buku Kas.</span></li>
-            <li class="flex items-start gap-2"><span class="text-emerald-600 font-mono-tech font-bold">[+]</span><span>Tombol <strong>1-Klik Tagih WA</strong> dengan pesan nominal sisa hutang otomatis.</span></li>
-            <li class="flex items-start gap-2"><span class="text-emerald-600 font-mono-tech font-bold">[+]</span><span><strong>Promo Diskon Periode</strong> otomatis terpotong di keranjang &amp; nonaktif otomatis saat masa promo berakhir.</span></li>
+            <li class="flex items-start gap-2"><span
+                class="text-emerald-600 font-mono-tech font-bold">[+]</span><span><strong>Sistem Kasbon /
+                  Piutang</strong> langsung dari layar pembayaran (<code
+                  class="font-mono-tech text-slate-800">[F6]</code>) lengkap dengan DP &amp; jatuh tempo.</span></li>
+            <li class="flex items-start gap-2"><span
+                class="text-emerald-600 font-mono-tech font-bold">[+]</span><span>Catat cicilan pelunasan yang otomatis
+                tercatat sebagai kas masuk di Buku Kas.</span></li>
+            <li class="flex items-start gap-2"><span
+                class="text-emerald-600 font-mono-tech font-bold">[+]</span><span>Tombol <strong>1-Klik Tagih
+                  WA</strong> dengan pesan nominal sisa hutang otomatis.</span></li>
+            <li class="flex items-start gap-2"><span
+                class="text-emerald-600 font-mono-tech font-bold">[+]</span><span><strong>Promo Diskon Periode</strong>
+                otomatis terpotong di keranjang &amp; nonaktif otomatis saat masa promo berakhir.</span></li>
           </ul>
         </div>
 
@@ -345,10 +383,20 @@
           </div>
           <h3 class="font-black text-base text-slate-950 mb-3">Dashboard Grafik, Laba &amp; Anti-Curang</h3>
           <ul class="space-y-2 text-xs text-slate-600 leading-relaxed flex-1">
-            <li class="flex items-start gap-2"><span class="text-emerald-600 font-mono-tech font-bold">[+]</span><span><strong>Dashboard Eksekutif</strong>: Grafik omzet 7 hari, komposisi metode pembayaran, dan jam ramai toko.</span></li>
-            <li class="flex items-start gap-2"><span class="text-emerald-600 font-mono-tech font-bold">[+]</span><span><strong>Laporan Laba Rugi &amp; Performa</strong>: Omzet &amp; margin per kasir serta Top 30 produk paling menguntungkan + Export CSV.</span></li>
-            <li class="flex items-start gap-2"><span class="text-emerald-600 font-mono-tech font-bold">[+]</span><span><strong>Audit Closing Shift (Z-Report)</strong>: Bandingkan uang fisik laci vs hitungan sistem untuk deteksi selisih kas.</span></li>
-            <li class="flex items-start gap-2"><span class="text-emerald-600 font-mono-tech font-bold">[+]</span><span>Monitoring stok kritis, riwayat pembelian supplier, retur terkontrol, dan buku kas harian.</span></li>
+            <li class="flex items-start gap-2"><span
+                class="text-emerald-600 font-mono-tech font-bold">[+]</span><span><strong>Dashboard Eksekutif</strong>:
+                Grafik omzet 7 hari, komposisi metode pembayaran, dan jam ramai toko.</span></li>
+            <li class="flex items-start gap-2"><span
+                class="text-emerald-600 font-mono-tech font-bold">[+]</span><span><strong>Laporan Laba Rugi &amp;
+                  Performa</strong>: Omzet &amp; margin per kasir serta Top 30 produk paling menguntungkan + Export
+                CSV.</span></li>
+            <li class="flex items-start gap-2"><span
+                class="text-emerald-600 font-mono-tech font-bold">[+]</span><span><strong>Audit Closing Shift
+                  (Z-Report)</strong>: Bandingkan uang fisik laci vs hitungan sistem untuk deteksi selisih kas.</span>
+            </li>
+            <li class="flex items-start gap-2"><span
+                class="text-emerald-600 font-mono-tech font-bold">[+]</span><span>Monitoring stok kritis, riwayat
+                pembelian supplier, retur terkontrol, dan buku kas harian.</span></li>
           </ul>
         </div>
 
@@ -356,14 +404,24 @@
         <div class="border border-slate-200 bg-white p-6 flex flex-col">
           <div class="flex items-center justify-between pb-3 mb-4 border-b border-slate-200">
             <span class="font-mono-tech text-[11px] font-bold text-blue-700">05 / MULTI-DEVICE</span>
-            <span class="font-mono-tech text-[10px] px-2 py-0.5 bg-blue-50 text-blue-700 font-bold">WIFI LAN LOKAL</span>
+            <span class="font-mono-tech text-[10px] px-2 py-0.5 bg-blue-50 text-blue-700 font-bold">WIFI LAN
+              LOKAL</span>
           </div>
           <h3 class="font-black text-base text-slate-950 mb-3">Aplikasi Android Scanner &amp; Kasir Tablet</h3>
           <ul class="space-y-2 text-xs text-slate-600 leading-relaxed flex-1">
-            <li class="flex items-start gap-2"><span class="text-emerald-600 font-mono-tech font-bold">[+]</span><span><strong>Gratis Bundling App Scanner HP</strong>: Input barang baru &amp; Stock Opname langsung keliling rak pakai kamera HP.</span></li>
-            <li class="flex items-start gap-2"><span class="text-emerald-600 font-mono-tech font-bold">[+]</span><span><strong>Mode Kasir Tablet/HP (Add-on)</strong>: PC kasir dan Tablet bisa jualan bareng sekaligus dalam 1 database lokal.</span></li>
-            <li class="flex items-start gap-2"><span class="text-emerald-600 font-mono-tech font-bold">[+]</span><span>Stok, harga level, shift, dan laporan omzet otomatis menyatu di komputer utama.</span></li>
-            <li class="flex items-start gap-2"><span class="text-emerald-600 font-mono-tech font-bold">[+]</span><span>Support cetak struk jarak jauh ke printer thermal di PC server &amp; kirim laporan closing ke WA.</span></li>
+            <li class="flex items-start gap-2"><span
+                class="text-emerald-600 font-mono-tech font-bold">[+]</span><span><strong>Gratis Bundling App Scanner
+                  HP</strong>: Input barang baru &amp; Stock Opname langsung keliling rak pakai kamera HP.</span></li>
+            <li class="flex items-start gap-2"><span
+                class="text-emerald-600 font-mono-tech font-bold">[+]</span><span><strong>Mode Kasir Tablet/HP
+                  (Add-on)</strong>: PC kasir dan Tablet bisa jualan bareng sekaligus dalam 1 database lokal.</span>
+            </li>
+            <li class="flex items-start gap-2"><span
+                class="text-emerald-600 font-mono-tech font-bold">[+]</span><span>Stok, harga level, shift, dan laporan
+                omzet otomatis menyatu di komputer utama.</span></li>
+            <li class="flex items-start gap-2"><span
+                class="text-emerald-600 font-mono-tech font-bold">[+]</span><span>Support cetak struk jarak jauh ke
+                printer thermal di PC server &amp; kirim laporan closing ke WA.</span></li>
           </ul>
         </div>
 
@@ -371,14 +429,23 @@
         <div class="border border-slate-200 bg-white p-6 flex flex-col">
           <div class="flex items-center justify-between pb-3 mb-4 border-b border-slate-200">
             <span class="font-mono-tech text-[11px] font-bold text-blue-700">06 / INFRASTRUKTUR</span>
-            <span class="font-mono-tech text-[10px] px-2 py-0.5 bg-emerald-50 text-emerald-700 font-bold">BELI PUTUS</span>
+            <span class="font-mono-tech text-[10px] px-2 py-0.5 bg-emerald-50 text-emerald-700 font-bold">BELI
+              PUTUS</span>
           </div>
           <h3 class="font-black text-base text-slate-950 mb-3">Hardware, Keamanan &amp; Offline-First</h3>
           <ul class="space-y-2 text-xs text-slate-600 leading-relaxed flex-1">
-            <li class="flex items-start gap-2"><span class="text-emerald-600 font-mono-tech font-bold">[+]</span><span><strong>100% Offline-First</strong>: Internet putus atau Wi-Fi mati, kasir tetap jalan kencang tanpa hambatan.</span></li>
-            <li class="flex items-start gap-2"><span class="text-emerald-600 font-mono-tech font-bold">[+]</span><span>Support Printer Thermal 58mm/80mm (ESC/POS), logo toko di struk, barcode retur, dan buka Cash Drawer otomatis.</span></li>
-            <li class="flex items-start gap-2"><span class="text-emerald-600 font-mono-tech font-bold">[+]</span><span>Hak akses bertingkat (Owner, Admin, Kasir) agar karyawan tidak bisa melihat harga modal atau hapus transaksi.</span></li>
-            <li class="flex items-start gap-2"><span class="text-emerald-600 font-mono-tech font-bold">[+]</span><span>Backup &amp; Restore database 1-klik. Ringan di PC/Laptop spek standar (RAM 4GB).</span></li>
+            <li class="flex items-start gap-2"><span
+                class="text-emerald-600 font-mono-tech font-bold">[+]</span><span><strong>100% Offline-First</strong>:
+                Internet putus atau Wi-Fi mati, kasir tetap jalan kencang tanpa hambatan.</span></li>
+            <li class="flex items-start gap-2"><span
+                class="text-emerald-600 font-mono-tech font-bold">[+]</span><span>Support Printer Thermal 58mm/80mm
+                (ESC/POS), logo toko di struk, barcode retur, dan buka Cash Drawer otomatis.</span></li>
+            <li class="flex items-start gap-2"><span
+                class="text-emerald-600 font-mono-tech font-bold">[+]</span><span>Hak akses bertingkat (Owner, Admin,
+                Kasir) agar karyawan tidak bisa melihat harga modal atau hapus transaksi.</span></li>
+            <li class="flex items-start gap-2"><span
+                class="text-emerald-600 font-mono-tech font-bold">[+]</span><span>Backup &amp; Restore database 1-klik.
+                Ringan di PC/Laptop spek standar (RAM 4GB).</span></li>
           </ul>
         </div>
       </div>
@@ -388,34 +455,29 @@
   <!-- ==================== CLOSING CTA ==================== -->
   <section class="bg-[#0B192C] text-white py-14">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 text-center space-y-5">
-      <div class="inline-flex items-center space-x-2 border border-slate-700 bg-slate-900 px-3 py-1 text-[11px] font-mono-tech font-bold text-emerald-400">
+      <div
+        class="inline-flex items-center space-x-2 border border-slate-700 bg-slate-900 px-3 py-1 text-[11px] font-mono-tech font-bold text-emerald-400">
         <span>MULAI RP 499 RIBU (SOFTWARE ONLY) · PAKET FULL SET SIAP PAKAI</span>
       </div>
       <h2 class="text-2xl sm:text-3xl font-black tracking-tight">
         Siap Coba atau Pasang POS SIGER PRO di Toko Anda?
       </h2>
       <p class="text-sm text-slate-300 max-w-2xl mx-auto">
-        Gratis konsultasi kebutuhan toko, instalasi, dan training kasir sampai bisa. Tersedia juga panduan lengkap langkah demi langkah.
+        Gratis konsultasi kebutuhan toko, instalasi, dan training kasir sampai bisa. Tersedia juga panduan lengkap
+        langkah demi langkah.
       </p>
       <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
-        <a
-          href="https://wa.me/6285709560357?text=Halo%20Mas%20Andi%20IDNACODE-DEV%2C%20saya%20tertarik%20dengan%20POS%20SIGER%20PRO%20setelah%20melihat%20halaman%20Demo%20%26%20Fitur."
-          target="_blank"
-          rel="noopener noreferrer"
-          class="px-6 py-3.5 bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-black tracking-wide border border-emerald-500 transition-colors"
-        >
+        <a href="https://wa.me/6285709560357?text=Halo%20Mas%20Andi%20IDNACODE-DEV%2C%20saya%20tertarik%20dengan%20POS%20SIGER%20PRO%20setelah%20melihat%20halaman%20Demo%20%26%20Fitur."
+          target="_blank" rel="noopener noreferrer"
+          class="px-6 py-3.5 bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-black tracking-wide border border-emerald-500 transition-colors">
           HUBUNGI WA: 0857-0956-0357
         </a>
-        <a
-          href="index.html#paket"
-          class="px-6 py-3.5 bg-white hover:bg-slate-100 text-slate-950 text-xs font-black tracking-wide border border-white transition-colors"
-        >
+        <a href="index.html#paket"
+          class="px-6 py-3.5 bg-white hover:bg-slate-100 text-slate-950 text-xs font-black tracking-wide border border-white transition-colors">
           LIHAT DAFTAR HARGA PAKET
         </a>
-        <a
-          href="panduan.html"
-          class="px-6 py-3.5 bg-transparent hover:bg-slate-800 text-slate-200 text-xs font-bold tracking-wide border border-slate-600 transition-colors"
-        >
+        <a href="panduan.html"
+          class="px-6 py-3.5 bg-transparent hover:bg-slate-800 text-slate-200 text-xs font-bold tracking-wide border border-slate-600 transition-colors">
           BACA PANDUAN PENGGUNAAN
         </a>
       </div>
@@ -440,7 +502,8 @@
   </footer>
 
   <!-- ==================== LIGHTBOX ZOOM MODAL ==================== -->
-  <div id="lightbox" class="fixed inset-0 z-50 hidden bg-slate-950/90 backdrop-blur-xs flex items-center justify-center p-4">
+  <div id="lightbox"
+    class="fixed inset-0 z-50 hidden bg-slate-950/90 backdrop-blur-xs flex items-center justify-center p-4">
     <div class="relative w-full max-w-6xl bg-slate-900 border border-slate-700 shadow-2xl">
       <div class="flex items-center justify-between px-4 py-3 border-b border-slate-800 bg-slate-950">
         <div class="min-w-0 pr-4">
@@ -448,13 +511,16 @@
           <div id="lb-title" class="text-sm font-bold text-white truncate"></div>
         </div>
         <div class="flex items-center space-x-2 shrink-0">
-          <button id="lb-prev" type="button" class="px-3 py-1.5 bg-slate-800 hover:bg-slate-700 text-slate-200 font-mono-tech text-xs font-bold border border-slate-700">
+          <button id="lb-prev" type="button"
+            class="px-3 py-1.5 bg-slate-800 hover:bg-slate-700 text-slate-200 font-mono-tech text-xs font-bold border border-slate-700">
             PREV
           </button>
-          <button id="lb-next" type="button" class="px-3 py-1.5 bg-slate-800 hover:bg-slate-700 text-slate-200 font-mono-tech text-xs font-bold border border-slate-700">
+          <button id="lb-next" type="button"
+            class="px-3 py-1.5 bg-slate-800 hover:bg-slate-700 text-slate-200 font-mono-tech text-xs font-bold border border-slate-700">
             NEXT
           </button>
-          <button id="lb-close" type="button" class="px-3 py-1.5 bg-rose-700 hover:bg-rose-600 text-white font-mono-tech text-xs font-bold border border-rose-600">
+          <button id="lb-close" type="button"
+            class="px-3 py-1.5 bg-rose-700 hover:bg-rose-600 text-white font-mono-tech text-xs font-bold border border-rose-600">
             [ESC] TUTUP
           </button>
         </div>
@@ -747,4 +813,5 @@
     })();
   </script>
 </body>
+
 </html>
