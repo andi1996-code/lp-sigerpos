@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pusat Panduan &amp; Tutorial — POS SIGER PRO | IDNACODE-DEV</title>
+  <meta name="description" content="Portal panduan resmi operasional Kasir, Admin, Setting Profil Toko, Printer Thermal, APK Scanner Android, dan Troubleshooting POS SIGER PRO." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;600;700;800&display=swap');
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      color: #0F172A;
+      background-color: #FFFFFF;
+    }
+    .font-mono-tech {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-variant-numeric: tabular-nums;
+    }
+    .grid-bg {
+      background-image:
+        linear-gradient(to right, rgba(15, 23, 42, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(15, 23, 42, 0.04) 1px, transparent 1px);
+      background-size: 36px 36px;
+    }
+    .kbd {
+      display: inline-block;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 2px 7px;
+      background: #0F172A;
+      color: #38BDF8;
+      border: 1px solid #334155;
+      line-height: 1.4;
+    }
+    details summary::-webkit-details-marker { display: none; }
+    @media print {
+      .no-print { display: none !important; }
+      body { background: #ffffff !important; }
+      .guide-card { break-inside: avoid; page-break-inside: avoid; }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-blue-700 selection:text-white">
+
+  <!-- ==================== STICKY NAVBAR ==================== -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-sm border-b border-slate-200 no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center space-x-2.5 group">
+        <img src="assets/logo-siger.png" alt="POS SIGER PRO" class="w-8 h-8 object-contain" />
+        <div class="leading-tight">
+          <div class="font-black text-sm tracking-tight text-slate-950">POS SIGER PRO</div>
+          <div class="font-mono-tech text-[10px] text-blue-700 font-bold uppercase">PUSAT PANDUAN RESMI</div>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center space-x-6 text-xs font-semibold text-slate-600">
+        <a href="#kasir" class="hover:text-slate-950 transition-colors">Kasir Harian</a>
+        <a href="#shortcut" class="hover:text-slate-950 transition-colors">Shortcut [F1–F12]</a>
+        <a href="#admin-profil" class="hover:text-slate-950 transition-colors">Setting Profil Toko</a>
+        <a href="#admin-fitur" class="hover:text-slate-950 transition-colors">Produk, Re-Order &amp; Neraca</a>
+        <a href="#apk-scanner" class="hover:text-slate-950 transition-colors">APK Scanner HP</a>
+        <a href="#troubleshoot" class="hover:text-slate-950 transition-colors">Troubleshooting</a>
+      </nav>
+
+      <div class="flex items-center space-x-2">
+        <a
+          href="panduan-lite/"
+          class="inline-flex items-center px-3 py-2 text-xs font-bold text-orange-700 bg-orange-50 hover:bg-orange-100 border border-orange-300 transition-colors"
+          title="Buka Panduan SIGER POS Lite / Android"
+        >
+          PANDUAN ANDROID / LITE
+        </a>
+        <button
+          type="button"
+          onclick="window.print()"
+          class="hidden sm:inline-flex items-center px-3 py-2 text-xs font-bold text-slate-700 bg-slate-100 hover:bg-slate-200 border border-slate-300 cursor-pointer"
+        >
+          CETAK / PDF
+        </button>
+        <a
+          href="https://wa.me/6285709560357?text=Halo%20IDNACODE-DEV%2C%20saya%20butuh%20bantuan%20penggunaan%20POS%20SIGER%20PRO."
+          target="_blank"
+          rel="noopener"
+          class="inline-flex items-center px-3.5 py-2 text-xs font-bold text-white bg-emerald-700 hover:bg-emerald-800 border border-emerald-800"
+        >
+          WA SUPPORT
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== HERO & INSTANT SEARCH ==================== -->
+  <section class="grid-bg border-b border-slate-200 py-10 sm:py-14">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 text-center">
+      <div class="inline-block font-mono-tech text-[11px] font-bold uppercase tracking-wider px-3 py-1 bg-blue-50 text-blue-800 border border-blue-200 mb-4">
+        DOKUMENTASI ONLINE • SELALU TERBARU • SIAP BUKA DI HP &amp; PC
+      </div>
+      <h1 class="text-3xl sm:text-5xl font-black tracking-tight text-slate-950 leading-tight">
+        Pusat Panduan &amp; Tutorial <span class="text-blue-700">POS SIGER PRO</span>
+      </h1>
+      <p class="mt-3 text-sm sm:text-base text-slate-600 max-w-2xl mx-auto">
+        Panduan langkah demi langkah lengkap dengan screenshot layar asli untuk <strong>Kasir Harian</strong>, <strong>Admin / Owner Toko</strong>, dan <strong>APK Android POS SIGER Scanner</strong>.
+      </p>
+
+      <!-- Instant Search Box -->
+      <div class="mt-6 max-w-2xl mx-auto no-print">
+        <div class="flex items-center bg-white border-2 border-slate-900 shadow-sm">
+          <span class="pl-3.5 pr-2 text-slate-400">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </span>
+          <input
+            id="guide-search"
+            type="text"
+            placeholder="Cari panduan cepat... misal: buka shift, hapus barang, printer, barcode, opname, backup"
+            class="w-full py-3 pr-3 text-sm text-slate-900 placeholder-slate-400 focus:outline-none"
+          />
+          <button
+            id="clear-search"
+            type="button"
+            class="hidden px-3 py-3 text-xs font-mono-tech font-bold text-slate-500 hover:text-slate-900 cursor-pointer"
+          >
+            HAPUS
+          </button>
+        </div>
+
+        <!-- Category Filter Chips -->
+        <div class="mt-3 flex flex-wrap items-center justify-center gap-2 text-xs font-mono-tech">
+          <button type="button" data-cat="all" class="cat-btn px-3 py-1.5 font-bold border border-slate-900 bg-slate-900 text-white cursor-pointer">SEMUA</button>
+          <button type="button" data-cat="kasir" class="cat-btn px-3 py-1.5 font-bold border border-slate-300 bg-white text-slate-700 hover:border-slate-900 cursor-pointer">KASIR HARIAN</button>
+          <button type="button" data-cat="admin" class="cat-btn px-3 py-1.5 font-bold border border-slate-300 bg-white text-slate-700 hover:border-slate-900 cursor-pointer">ADMIN &amp; PROFIL</button>
+          <button type="button" data-cat="apk" class="cat-btn px-3 py-1.5 font-bold border border-slate-300 bg-white text-slate-700 hover:border-slate-900 cursor-pointer">APK SCANNER HP</button>
+          <button type="button" data-cat="troubleshoot" class="cat-btn px-3 py-1.5 font-bold border border-slate-300 bg-white text-slate-700 hover:border-slate-900 cursor-pointer">TROUBLESHOOTING</button>
+        </div>
+        <div id="search-count" class="hidden mt-2 text-xs font-mono-tech text-blue-700 font-bold"></div>
+      </div>
+    </div>
+  </section>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 py-10 space-y-14">
+
+    <!-- ==================== SECTION 1: KASIR HARIAN ==================== -->
+    <section id="kasir" data-section="kasir" class="space-y-5">
+      <div class="border-b-2 border-slate-900 pb-3 flex flex-wrap items-end justify-between gap-2">
+        <div>
+          <div class="font-mono-tech text-[11px] font-bold text-blue-700 uppercase">BAGIAN 01 • OPERASIONAL KASIR</div>
+          <h2 class="text-2xl font-black text-slate-950">Panduan Harian Kasir (Buka Shift s/d Tutup Shift)</h2>
+        </div>
+        <span class="font-mono-tech text-xs text-slate-500">Wajib dipahami kasir di hari pertama</span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <article class="guide-card border border-slate-300 bg-white p-5" data-cat="kasir" data-keywords="login pin buka shift modal kas awal laci">
+          <div class="flex items-center justify-between mb-2">
+            <span class="font-mono-tech text-[11px] font-extrabold px-2 py-0.5 bg-blue-700 text-white">LANGKAH 1</span>
+            <span class="font-mono-tech text-[11px] text-slate-500">WAJIB SEBELUM JUALAN</span>
+          </div>
+          <h3 class="font-extrabold text-base text-slate-950">Login PIN &amp; Buka Shift Harian</h3>
+          <ol class="mt-2.5 space-y-1.5 text-sm text-slate-700 list-decimal list-inside">
+            <li>Masukkan <strong>Username</strong> (contoh: <code class="font-mono-tech text-xs bg-slate-100 px-1">kasir1</code>) dan <strong>PIN 6 digit</strong> lalu tekan <span class="kbd">ENTER</span>.</li>
+            <li>Pada jendela <strong>Buka Shift</strong>, hitung uang receh modal awal di laci kasir (misal <strong>Rp 200.000</strong>), ketik nominalnya lalu klik <strong>BUKA SHIFT</strong>.</li>
+            <li>Pastikan status shift di kanan atas berubah menjadi <strong>SHIFT OPEN</strong>.</li>
+          </ol>
+        </article>
+
+        <article class="guide-card border border-slate-300 bg-white p-5" data-cat="kasir" data-keywords="scan barcode cari barang manual f1 tanpa barcode obat">
+          <div class="flex items-center justify-between mb-2">
+            <span class="font-mono-tech text-[11px] font-extrabold px-2 py-0.5 bg-blue-700 text-white">LANGKAH 2</span>
+            <span class="kbd">F1</span>
+          </div>
+          <h3 class="font-extrabold text-base text-slate-950">Scan Barcode &amp; Cari Manual Tanpa Barcode</h3>
+          <ul class="mt-2.5 space-y-1.5 text-sm text-slate-700">
+            <li><strong>Barang Berbarcode:</strong> Langsung arahkan scanner ke kemasan. Barang otomatis masuk keranjang (scan 2x = Qty otomatis jadi 2).</li>
+            <li><strong>Tanpa Barcode (obat strip / curah):</strong> Tekan <span class="kbd">F1</span>, ketik sebagian nama barang, pilih pakai panah, lalu tekan <span class="kbd">ENTER</span>.</li>
+            <li><strong>Qty Cepat di Kolom Scan:</strong> Ketik <code class="font-mono-tech text-xs bg-slate-100 px-1">5*8992772000011</code> lalu Enter untuk langsung memasukkan 5 pcs sekaligus.</li>
+          </ul>
+        </article>
+
+        <article class="guide-card border border-slate-300 bg-white p-5" data-cat="kasir" data-keywords="ubah qty jumlah satuan strip box diskon f2 f3 f4">
+          <div class="flex items-center justify-between mb-2">
+            <span class="font-mono-tech text-[11px] font-extrabold px-2 py-0.5 bg-blue-700 text-white">LANGKAH 3</span>
+            <div class="space-x-1"><span class="kbd">F2</span><span class="kbd">F3</span><span class="kbd">F4</span></div>
+          </div>
+          <h3 class="font-extrabold text-base text-slate-950">Ubah Jumlah, Ganti Satuan &amp; Diskon Item</h3>
+          <ul class="mt-2.5 space-y-1.5 text-sm text-slate-700">
+            <li>Sorot baris barang di tabel keranjang menggunakan tombol panah <span class="kbd">▲</span> / <span class="kbd">▼</span>.</li>
+            <li>Tekan <span class="kbd">F2</span> untuk mengubah <strong>Jumlah (Qty)</strong> beli (mendukung desimal seperti <code class="font-mono-tech text-xs bg-slate-100 px-1">0.5</code> Kg).</li>
+            <li>Tekan <span class="kbd">F3</span> untuk mengganti <strong>Satuan</strong> (misal <em>Pcs / Strip / Box</em>).</li>
+            <li>Tekan <span class="kbd">F4</span> untuk memberi <strong>Diskon Item</strong> (Rupiah atau Persen).</li>
+          </ul>
+        </article>
+
+        <article class="guide-card border border-slate-300 bg-white p-5" data-cat="kasir" data-keywords="hapus item keranjang batal delete del esc salah scan">
+          <div class="flex items-center justify-between mb-2">
+            <span class="font-mono-tech text-[11px] font-extrabold px-2 py-0.5 bg-rose-700 text-white">LANGKAH 4</span>
+            <div class="space-x-1"><span class="kbd">DEL</span><span class="kbd">ESC</span></div>
+          </div>
+          <h3 class="font-extrabold text-base text-slate-950">Hapus 1 Item &amp; Batalkan Seluruh Keranjang</h3>
+          <ul class="mt-2.5 space-y-1.5 text-sm text-slate-700">
+            <li><strong>Hapus 1 Barang Salah Scan:</strong> Pilih baris barang dengan panah <span class="kbd">▲</span>/<span class="kbd">▼</span> lalu tekan <span class="kbd">DEL</span> (atau klik ikon hapus di kanan baris).</li>
+            <li><strong>Batalkan Semua Belanjaan:</strong> Tekan <span class="kbd">ESC</span> lalu konfirmasi untuk mengosongkan seluruh keranjang belanja.</li>
+          </ul>
+        </article>
+
+        <article class="guide-card border border-slate-300 bg-white p-5" data-cat="kasir" data-keywords="tunda antrean hold panggil recall member poin f5 f6 f11">
+          <div class="flex items-center justify-between mb-2">
+            <span class="font-mono-tech text-[11px] font-extrabold px-2 py-0.5 bg-blue-700 text-white">LANGKAH 5</span>
+            <div class="space-x-1"><span class="kbd">F5</span><span class="kbd">F6</span><span class="kbd">F11</span></div>
+          </div>
+          <h3 class="font-extrabold text-base text-slate-950">Tunda Antrean (Hold), Panggil &amp; Member</h3>
+          <ul class="mt-2.5 space-y-1.5 text-sm text-slate-700">
+            <li><strong>Tunda Antrean (<span class="kbd">F5</span>):</strong> Jika pembeli lupa ambil barang tambahan, tekan <span class="kbd">F5</span>, tulis catatan singkat (misal <em>"Ibu baju biru"</em>) agar antrean belakang tetap jalan.</li>
+            <li><strong>Panggil Kembali (<span class="kbd">F6</span>):</strong> Saat pembeli kembali, tekan <span class="kbd">F6</span> dan pilih antrean tadi — semua barang kembali utuh tanpa scan ulang.</li>
+            <li><strong>Pilih Member (<span class="kbd">F11</span>):</strong> Cari member pakai No. HP / Nama agar poin belanja otomatis bertambah.</li>
+          </ul>
+        </article>
+
+        <article class="guide-card border border-slate-300 bg-white p-5" data-cat="kasir" data-keywords="bayar pembayaran tunai qris transfer split struk end ctrl enter">
+          <div class="flex items-center justify-between mb-2">
+            <span class="font-mono-tech text-[11px] font-extrabold px-2 py-0.5 bg-emerald-700 text-white">LANGKAH 6</span>
+            <span class="kbd">END / CTRL+ENTER</span>
+          </div>
+          <h3 class="font-extrabold text-base text-slate-950">Pembayaran, Split Payment &amp; Cetak Struk</h3>
+          <ol class="mt-2.5 space-y-1.5 text-sm text-slate-700 list-decimal list-inside">
+            <li>Tekan <span class="kbd">END</span> atau <span class="kbd">CTRL+ENTER</span> untuk membuka jendela Pembayaran.</li>
+            <li>Pilih <strong>Tunai</strong>, <strong>QRIS</strong>, <strong>Transfer</strong>, atau <strong>Split Bayar</strong> (kombinasi Tunai + Non-Tunai).</li>
+            <li>Ketik nominal uang diterima (atau klik pecahan cepat 50rb/100rb/Uang Pas) lalu tekan <span class="kbd">ENTER</span> — kembalian tampil otomatis, struk tercetak, dan laci kasir terbuka.</li>
+          </ol>
+        </article>
+
+        <article class="guide-card border border-slate-300 bg-white p-5 md:col-span-2" data-cat="kasir" data-keywords="kas keluar petty cash tutup shift z-report backup f8 f10">
+          <div class="flex items-center justify-between mb-2">
+            <span class="font-mono-tech text-[11px] font-extrabold px-2 py-0.5 bg-slate-900 text-white">LANGKAH 7</span>
+            <div class="space-x-1"><span class="kbd">F8</span><span class="kbd">F10</span></div>
+          </div>
+          <h3 class="font-extrabold text-base text-slate-950">Catat Kas Kecil [F8] &amp; Tutup Shift / Z-Report [F10]</h3>
+          <div class="mt-2.5 grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm text-slate-700">
+            <div class="bg-slate-50 border border-slate-200 p-3.5">
+              <div class="font-bold text-slate-900 mb-1">Kas Masuk / Kas Keluar (<span class="kbd">F8</span>)</div>
+              <p>Setiap mengambil uang dari laci (beli plastik, galon, bayar kurir) <strong>wajib dicatat di [F8]</strong> agar perhitungan kas di akhir shift tetap cocok (nol selisih).</p>
+            </div>
+            <div class="bg-emerald-50 border border-emerald-200 p-3.5">
+              <div class="font-bold text-emerald-950 mb-1">Tutup Shift &amp; Z-Report (<span class="kbd">F10</span>)</div>
+              <p>Di akhir jam kerja, tekan <span class="kbd">F10</span>, hitung fisik uang laci lalu ketik jumlahnya. Sistem otomatis menghitung selisih, mencetak <strong>Z-Report</strong>, dan menjalankan <strong>Auto-Backup Database</strong>.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Shortcut Cheat Sheet -->
+      <div id="shortcut" class="guide-card border-2 border-slate-900 bg-slate-950 text-white p-5" data-cat="kasir" data-keywords="shortcut tombol cepat keyboard f1 f2 f3 f4 f5 f6 f7 f8 f9 f10 f11 f12 del esc end">
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-slate-800">
+          <div>
+            <div class="font-mono-tech text-[10px] text-sky-400 font-bold uppercase">CONTEKAN MEJA KASIR</div>
+            <h3 class="font-black text-lg">Daftar Lengkap Shortcut Keyboard POS SIGER PRO</h3>
+          </div>
+          <button type="button" onclick="window.print()" class="no-print px-3 py-1.5 bg-blue-700 hover:bg-blue-600 text-xs font-mono-tech font-bold border border-blue-500 cursor-pointer">
+            CETAK CONTEKAN
+          </button>
+        </div>
+        <div class="mt-4 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-2.5 text-xs">
+          <div class="bg-slate-900 border border-slate-800 p-2.5 flex items-center gap-2.5"><span class="kbd">F1</span><span>Cari Barang Manual</span></div>
+          <div class="bg-slate-900 border border-slate-800 p-2.5 flex items-center gap-2.5"><span class="kbd">F2</span><span>Ubah Jumlah (Qty)</span></div>
+          <div class="bg-slate-900 border border-slate-800 p-2.5 flex items-center gap-2.5"><span class="kbd">F3</span><span>Ganti Satuan (Pcs/Box)</span></div>
+          <div class="bg-slate-900 border border-slate-800 p-2.5 flex items-center gap-2.5"><span class="kbd">F4</span><span>Diskon Per Item</span></div>
+          <div class="bg-slate-900 border border-slate-800 p-2.5 flex items-center gap-2.5"><span class="kbd">F5</span><span>Tunda Antrean (Hold)</span></div>
+          <div class="bg-slate-900 border border-slate-800 p-2.5 flex items-center gap-2.5"><span class="kbd">F6</span><span>Panggil Transaksi Tunda</span></div>
+          <div class="bg-slate-900 border border-slate-800 p-2.5 flex items-center gap-2.5"><span class="kbd">F7</span><span>Buka Laci Kasir</span></div>
+          <div class="bg-slate-900 border border-slate-800 p-2.5 flex items-center gap-2.5"><span class="kbd">F8</span><span>Kas Masuk / Keluar</span></div>
+          <div class="bg-slate-900 border border-slate-800 p-2.5 flex items-center gap-2.5"><span class="kbd">F9</span><span>Menu Admin / Backoffice</span></div>
+          <div class="bg-slate-900 border border-slate-800 p-2.5 flex items-center gap-2.5"><span class="kbd">F10</span><span>Tutup Shift (Z-Report)</span></div>
+          <div class="bg-slate-900 border border-slate-800 p-2.5 flex items-center gap-2.5"><span class="kbd">F11</span><span>Pilih / Daftar Member</span></div>
+          <div class="bg-slate-900 border border-slate-800 p-2.5 flex items-center gap-2.5"><span class="kbd">F12</span><span>Ganti Kasir / Kunci Layar</span></div>
+          <div class="bg-slate-900 border border-rose-800 p-2.5 flex items-center gap-2.5"><span class="kbd text-rose-400">DEL</span><span>Hapus 1 Item Keranjang</span></div>
+          <div class="bg-slate-900 border border-amber-800 p-2.5 flex items-center gap-2.5"><span class="kbd text-amber-300">ESC</span><span>Batalkan Keranjang</span></div>
+          <div class="bg-emerald-950 border border-emerald-600 p-2.5 flex items-center gap-2.5 col-span-2"><span class="kbd text-emerald-300">END / CTRL+ENTER</span><span class="font-bold text-emerald-200">Bayar &amp; Cetak Struk</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 2: ADMIN SETTING PROFIL TOKO (VISUAL ANNOTATED) ==================== -->
+    <section id="admin-profil" data-section="admin" class="space-y-5">
+      <div class="border-b-2 border-slate-900 pb-3 flex flex-wrap items-end justify-between gap-2">
+        <div>
+          <div class="font-mono-tech text-[11px] font-bold text-blue-700 uppercase">BAGIAN 02 • PANDUAN ADMIN BERGAMBAR</div>
+          <h2 class="text-2xl font-black text-slate-950">Setting Profil Toko, Printer Thermal, QR Server &amp; Backup</h2>
+        </div>
+        <span class="font-mono-tech text-xs text-slate-500">Klik gambar untuk memperbesar</span>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+        <!-- Step 1 -->
+        <article class="guide-card border border-slate-300 bg-white overflow-hidden" data-cat="admin" data-keywords="admin f9 pengaturan menu sidebar profil toko">
+          <div class="bg-slate-100 border-b border-slate-300 px-4 py-2.5 flex items-center justify-between">
+            <span class="font-extrabold text-sm text-slate-950">1. Masuk Backoffice Admin &amp; Buka Pengaturan</span>
+            <span class="kbd">F9</span>
+          </div>
+          <div class="p-4 space-y-3">
+            <img src="assets/guide/step1_menu.png" alt="Langkah 1 Menu Pengaturan" class="zoomable w-full border border-slate-300 cursor-zoom-in" />
+            <p class="text-sm text-slate-700"><span class="font-mono-tech font-bold bg-blue-700 text-white px-1.5 py-0.5 text-xs mr-1">[1]</span> Tekan <strong>[F9]</strong> dari layar kasir, login dengan akun <strong>Admin</strong> (PIN default: <code class="font-mono-tech text-xs bg-slate-100 px-1">999999</code>), lalu klik menu <strong>PENGATURAN &amp; BACKUP</strong> di sidebar kiri bawah.</p>
+          </div>
+        </article>
+
+        <!-- Step 2 -->
+        <article class="guide-card border border-slate-300 bg-white overflow-hidden" data-cat="admin" data-keywords="nama toko alamat telepon footer struk upload logo">
+          <div class="bg-slate-100 border-b border-slate-300 px-4 py-2.5 flex items-center justify-between">
+            <span class="font-extrabold text-sm text-slate-950">2. Isi Identitas Toko, Footer Struk &amp; Logo</span>
+            <span class="font-mono-tech text-[10px] font-bold text-blue-700">HEADER STRUK</span>
+          </div>
+          <div class="p-4 space-y-3">
+            <img src="assets/guide/step2_profile.png" alt="Langkah 2 Profil Toko dan Logo" class="zoomable w-full border border-slate-300 cursor-zoom-in" />
+            <ul class="space-y-1.5 text-sm text-slate-700">
+              <li><span class="font-mono-tech font-bold bg-blue-700 text-white px-1.5 py-0.5 text-xs mr-1">[1]</span> Isi <strong>Nama Toko</strong>, <strong>Alamat</strong>, dan <strong>No. WA</strong> untuk header struk.</li>
+              <li><span class="font-mono-tech font-bold bg-emerald-700 text-white px-1.5 py-0.5 text-xs mr-1">[2]</span> Isi <strong>Catatan Kaki Struk (Footer)</strong> di bagian bawah nota.</li>
+              <li><span class="font-mono-tech font-bold bg-amber-600 text-white px-1.5 py-0.5 text-xs mr-1">[3]</span> Klik <strong>UPLOAD LOGO</strong> (opsional) untuk menampilkan logo toko pada struk thermal.</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Step 3 -->
+        <article class="guide-card border border-slate-300 bg-white overflow-hidden" data-cat="admin" data-keywords="printer thermal usb 58mm 80mm deteksi scan laci kasir">
+          <div class="bg-slate-100 border-b border-slate-300 px-4 py-2.5 flex items-center justify-between">
+            <span class="font-extrabold text-sm text-slate-950">3. Atur Printer Thermal &amp; Laci Uang Otomatis</span>
+            <span class="font-mono-tech text-[10px] font-bold text-blue-700">HARDWARE</span>
+          </div>
+          <div class="p-4 space-y-3">
+            <img src="assets/guide/step3_printer.png" alt="Langkah 3 Pengaturan Printer" class="zoomable w-full border border-slate-300 cursor-zoom-in" />
+            <ul class="space-y-1.5 text-sm text-slate-700">
+              <li><span class="font-mono-tech font-bold bg-blue-700 text-white px-1.5 py-0.5 text-xs mr-1">[1]</span> Pilih <strong>Ukuran Kertas Struk</strong> (<strong>58 mm</strong> atau <strong>80 mm</strong>).</li>
+              <li><span class="font-mono-tech font-bold bg-amber-600 text-white px-1.5 py-0.5 text-xs mr-1">[2]</span> Aktifkan <strong>Laci Kasir Otomatis</strong> jika menggunakan cash drawer.</li>
+              <li><span class="font-mono-tech font-bold bg-emerald-700 text-white px-1.5 py-0.5 text-xs mr-1">[3]</span> Klik <strong>DETEKSI PRINTER</strong> lalu pilih nama printer thermal yang terpasang.</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Step 4 -->
+        <article class="guide-card border border-slate-300 bg-white overflow-hidden" data-cat="admin" data-keywords="qr code server lan 45455 tes cetak simpan pengaturan">
+          <div class="bg-slate-100 border-b border-slate-300 px-4 py-2.5 flex items-center justify-between">
+            <span class="font-extrabold text-sm text-slate-950">4. QR Koneksi APK HP, Tes Cetak &amp; Simpan</span>
+            <span class="font-mono-tech text-[10px] font-bold text-emerald-700">WAJIB SIMPAN</span>
+          </div>
+          <div class="p-4 space-y-3">
+            <img src="assets/guide/step4_network_save.png" alt="Langkah 4 QR Server dan Simpan" class="zoomable w-full border border-slate-300 cursor-zoom-in" />
+            <ul class="space-y-1.5 text-sm text-slate-700">
+              <li><span class="font-mono-tech font-bold bg-emerald-700 text-white px-1.5 py-0.5 text-xs mr-1">[1]</span> Scan <strong>QR Code Server</strong> ini dari APK <strong>POS SIGER SCANNER</strong> agar HP konek otomatis tanpa ketik IP.</li>
+              <li><span class="font-mono-tech font-bold bg-rose-700 text-white px-1.5 py-0.5 text-xs mr-1">[2]</span> Klik <strong>TES CETAK STRUK &amp; BUKA LACI</strong> untuk uji coba printer.</li>
+              <li><span class="font-mono-tech font-bold bg-blue-700 text-white px-1.5 py-0.5 text-xs mr-1">[3]</span> Klik <strong>SIMPAN PENGATURAN</strong> agar semua perubahan tersimpan permanen.</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Step 5 -->
+        <article class="guide-card border border-slate-300 bg-white overflow-hidden lg:col-span-2" data-cat="admin" data-keywords="backup restore database flashdisk auto daily shift db">
+          <div class="bg-slate-100 border-b border-slate-300 px-4 py-2.5 flex items-center justify-between">
+            <span class="font-extrabold text-sm text-slate-950">5. Auto-Backup Harian &amp; Salin Database ke Flashdisk</span>
+            <span class="font-mono-tech text-[10px] font-bold text-emerald-700">KEAMANAN DATA</span>
+          </div>
+          <div class="p-4 grid grid-cols-1 lg:grid-cols-12 gap-5 items-center">
+            <div class="lg:col-span-7">
+              <img src="assets/guide/step5_backup.png" alt="Langkah 5 Backup Database" class="zoomable w-full border border-slate-300 cursor-zoom-in" />
+            </div>
+            <div class="lg:col-span-5 space-y-2.5 text-sm text-slate-700">
+              <p>POS SIGER PRO otomatis membuat backup setiap hari saat aplikasi dibuka dan setiap kali kasir tutup shift (menyimpan 14 file terbaru).</p>
+              <p><span class="font-mono-tech font-bold bg-emerald-700 text-white px-1.5 py-0.5 text-xs mr-1">[1]</span> Klik <strong>BACKUP DATABASE SEKARANG (.DB)</strong> untuk membuat cadangan manual kapan saja.</p>
+              <p><span class="font-mono-tech font-bold bg-blue-700 text-white px-1.5 py-0.5 text-xs mr-1">[2]</span> Klik <strong>BUKA FOLDER BACKUP (FLASHDISK)</strong> untuk langsung membuka folder <code class="font-mono-tech text-xs bg-slate-100 px-1">Documents/POS_SIGER_BACKUP</code> lalu salin ke flashdisk Anda.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 2B: MANAJEMEN USER & GANTI PIN ==================== -->
+    <section id="admin-users" data-section="admin" class="space-y-5">
+      <div class="border-b-2 border-slate-900 pb-3 flex flex-wrap items-end justify-between gap-2">
+        <div>
+          <div class="font-mono-tech text-[11px] font-bold text-blue-700 uppercase">BAGIAN 02B • KEAMANAN &amp; HAK AKSES</div>
+          <h2 class="text-2xl font-black text-slate-950">Manajemen User, Tambah Kasir &amp; Ganti PIN Default</h2>
+        </div>
+        <span class="font-mono-tech text-xs text-slate-500">Khusus akun Admin / Owner</span>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+        <article class="guide-card border border-slate-300 bg-white overflow-hidden" data-cat="admin" data-keywords="akun hak akses user menu sidebar admin">
+          <div class="bg-slate-100 border-b border-slate-300 px-4 py-2.5 flex items-center justify-between">
+            <span class="font-extrabold text-sm text-slate-950">1. Buka Menu Akun &amp; Hak Akses</span>
+            <span class="font-mono-tech text-[10px] font-bold text-blue-700">ADMIN ONLY</span>
+          </div>
+          <div class="p-4 space-y-3">
+            <img src="assets/guide/bab2_step1_menu.png" alt="Buka Menu Akun & Hak Akses" class="zoomable w-full border border-slate-300 cursor-zoom-in" />
+            <p class="text-sm text-slate-700"><span class="font-mono-tech font-bold bg-blue-700 text-white px-1.5 py-0.5 text-xs mr-1">[1]</span> Di Backoffice Admin (<code class="font-mono-tech text-xs bg-slate-100 px-1">[F9]</code>), klik menu <strong>AKUN &amp; HAK AKSES</strong> di sidebar kiri bawah.</p>
+          </div>
+        </article>
+
+        <article class="guide-card border border-slate-300 bg-white overflow-hidden" data-cat="admin" data-keywords="tambah petugas kasir edit ganti pin default 999999 111111">
+          <div class="bg-slate-100 border-b border-slate-300 px-4 py-2.5 flex items-center justify-between">
+            <span class="font-extrabold text-sm text-slate-950">2. Tambah Petugas / Edit PIN</span>
+            <span class="font-mono-tech text-[10px] font-bold text-amber-700">GANTI PIN</span>
+          </div>
+          <div class="p-4 space-y-3">
+            <img src="assets/guide/bab2_step2_list.png" alt="Daftar Petugas dan Edit PIN" class="zoomable w-full border border-slate-300 cursor-zoom-in" />
+            <ul class="space-y-1.5 text-sm text-slate-700">
+              <li><span class="font-mono-tech font-bold bg-blue-700 text-white px-1.5 py-0.5 text-xs mr-1">[1]</span> Klik <strong>TAMBAH PETUGAS BARU</strong> untuk buat akun kasir / supervisor baru.</li>
+              <li><span class="font-mono-tech font-bold bg-amber-600 text-white px-1.5 py-0.5 text-xs mr-1">[2]</span> Klik ikon <strong>Edit</strong> untuk mengganti PIN default (<code class="font-mono-tech text-xs bg-slate-100 px-1">999999</code> / <code class="font-mono-tech text-xs bg-slate-100 px-1">111111</code>).</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="guide-card border border-slate-300 bg-white overflow-hidden" data-cat="admin" data-keywords="role kasir supervisor admin pin 4-6 digit simpan akun rbac">
+          <div class="bg-slate-100 border-b border-slate-300 px-4 py-2.5 flex items-center justify-between">
+            <span class="font-extrabold text-sm text-slate-950">3. Atur Role, PIN &amp; Simpan</span>
+            <span class="font-mono-tech text-[10px] font-bold text-emerald-700">RBAC</span>
+          </div>
+          <div class="p-4 space-y-3">
+            <img src="assets/guide/bab2_step3_form.png" alt="Form Tambah Akun Petugas" class="zoomable w-full border border-slate-300 cursor-zoom-in" />
+            <ul class="space-y-1.5 text-sm text-slate-700">
+              <li><span class="font-mono-tech font-bold bg-blue-700 text-white px-1.5 py-0.5 text-xs mr-1">[1]</span> Pilih Role: <strong>Kasir</strong> (jualan saja), <strong>Supervisor</strong> (stok &amp; produk), atau <strong>Admin</strong> (penuh).</li>
+              <li><span class="font-mono-tech font-bold bg-amber-600 text-white px-1.5 py-0.5 text-xs mr-1">[2]</span> Isi <strong>Kode PIN (4–6 digit)</strong> unik per karyawan.</li>
+              <li><span class="font-mono-tech font-bold bg-emerald-700 text-white px-1.5 py-0.5 text-xs mr-1">[3]</span> Klik <strong>SIMPAN AKUN</strong>.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 3: BAB 3 MASTER PRODUK & CETAK BARCODE ==================== -->
+    <section id="admin-fitur" data-section="admin" class="space-y-5">
+      <div class="border-b-2 border-slate-900 pb-3">
+        <div class="font-mono-tech text-[11px] font-bold text-blue-700 uppercase">BAB 03 • MASTER PRODUK, MULTI-SATUAN &amp; CETAK BARCODE 58x40</div>
+        <h2 class="text-2xl font-black text-slate-950">Master Produk, Cetak Barcode, Re-Order Sales &amp; Laba Rugi</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <article class="guide-card border border-slate-300 bg-white overflow-hidden" data-cat="admin" data-keywords="bab 3 master produk daftar barang tambah barang cetak label barcode">
+          <div class="bg-slate-900 text-white px-4 py-2.5 flex items-center justify-between">
+            <span class="font-mono-tech text-xs font-extrabold text-emerald-400">BAB 3 • LANGKAH 1</span>
+            <span class="text-xs font-bold">Buka Menu Master Produk</span>
+          </div>
+          <div class="p-4 space-y-3">
+            <img src="assets/guide/bab3_step1_master_produk.png" alt="Bab 3 Langkah 1 - Menu Master Produk" class="w-full border border-slate-200 cursor-zoom-in" onclick="openLightbox(this.src, this.alt)" />
+            <ul class="space-y-1 text-sm text-slate-700">
+              <li><span class="font-mono-tech font-bold bg-blue-700 text-white px-1.5 py-0.5 text-xs mr-1">[1]</span> Klik <strong>MASTER PRODUK</strong> di sidebar Admin untuk melihat katalog barang, modal (HPP), harga jual, dan stok fisik.</li>
+              <li><span class="font-mono-tech font-bold bg-emerald-700 text-white px-1.5 py-0.5 text-xs mr-1">[2]</span> Klik <strong>TAMBAH BARANG</strong> untuk input barang baru, atau <span class="font-mono-tech font-bold bg-amber-600 text-white px-1.5 py-0.5 text-xs mx-0.5">[3]</span> <strong>CETAK LABEL / BARCODE</strong>.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="guide-card border border-slate-300 bg-white overflow-hidden" data-cat="admin" data-keywords="bab 3 tambah barang hpp harga jual supplier utama sales reorder salah harga">
+          <div class="bg-slate-900 text-white px-4 py-2.5 flex items-center justify-between">
+            <span class="font-mono-tech text-xs font-extrabold text-emerald-400">BAB 3 • LANGKAH 2</span>
+            <span class="text-xs font-bold">Isi Nama Produk, HPP &amp; Supplier Utama</span>
+          </div>
+          <div class="p-4 space-y-3">
+            <img src="assets/guide/bab3_step2_tambah_produk.png" alt="Bab 3 Langkah 2 - Isi Nama Produk, HPP & Supplier Utama" class="w-full border border-slate-200 cursor-zoom-in" onclick="openLightbox(this.src, this.alt)" />
+            <ul class="space-y-1 text-sm text-slate-700">
+              <li><span class="font-mono-tech font-bold bg-blue-700 text-white px-1.5 py-0.5 text-xs mr-1">[1]</span> Isi <strong>Nama Barang</strong>, <strong>Modal (HPP)</strong>, <strong>Harga Jual</strong>, dan <strong>Stok Awal</strong>. Jika Harga Jual &le; HPP, sistem otomatis memberi peringatan merah.</li>
+              <li><span class="font-mono-tech font-bold bg-amber-600 text-white px-1.5 py-0.5 text-xs mr-1">[2]</span> Pilih <strong>Sales / Supplier Utama</strong> agar sistem otomatis menyiapkan tombol <em>Order WA ke Sales</em> saat stok menipis.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="guide-card border border-slate-300 bg-white overflow-hidden" data-cat="admin" data-keywords="bab 3 multi satuan grosir auto ean 13 barcode otomatis simpan produk">
+          <div class="bg-slate-900 text-white px-4 py-2.5 flex items-center justify-between">
+            <span class="font-mono-tech text-xs font-extrabold text-emerald-400">BAB 3 • LANGKAH 3</span>
+            <span class="text-xs font-bold">Auto EAN-13, Multi-Satuan &amp; Simpan</span>
+          </div>
+          <div class="p-4 space-y-3">
+            <img src="assets/guide/bab3_step3_satuan_barcode.png" alt="Bab 3 Langkah 3 - Auto EAN-13 & Simpan Produk" class="w-full border border-slate-200 cursor-zoom-in" onclick="openLightbox(this.src, this.alt)" />
+            <ul class="space-y-1 text-sm text-slate-700">
+              <li><span class="font-mono-tech font-bold bg-violet-700 text-white px-1.5 py-0.5 text-xs mr-1">[1]</span> Untuk obat strip / barang tanpa barcode pabrik, klik <strong>AUTO EAN-13</strong> agar sistem membuatkan kode 13 digit siap scan.</li>
+              <li><span class="font-mono-tech font-bold bg-emerald-700 text-white px-1.5 py-0.5 text-xs mr-1">[2]</span> Tambahkan satuan bertingkat (<em>Strip / Box</em>) atau harga grosir bila perlu, lalu klik <strong>SIMPAN PRODUK</strong>.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="guide-card border border-slate-300 bg-white overflow-hidden" data-cat="admin" data-keywords="bab 3 cetak stiker barcode label harga rak 58x40 a4 18 lembar thermal kalibrasi">
+          <div class="bg-slate-900 text-white px-4 py-2.5 flex items-center justify-between">
+            <span class="font-mono-tech text-xs font-extrabold text-emerald-400">BAB 3 • LANGKAH 4</span>
+            <span class="text-xs font-bold">Cetak Label Barcode 58x40 (A4 / Thermal)</span>
+          </div>
+          <div class="p-4 space-y-3">
+            <img src="assets/guide/bab3_step4_cetak_label.png" alt="Bab 3 Langkah 4 - Cetak Label Barcode 58x40" class="w-full border border-slate-200 cursor-zoom-in" onclick="openLightbox(this.src, this.alt)" />
+            <ul class="space-y-1 text-sm text-slate-700">
+              <li><span class="font-mono-tech font-bold bg-amber-600 text-white px-1.5 py-0.5 text-xs mr-1">[1]</span> Pilih produk &amp; jumlah salinan, pilih kertas (<strong>A4 isi 18 Label 58x40mm</strong> atau <strong>Roll Thermal 58x40mm</strong>), atur <strong>KALIBRASI</strong> X/Y bila perlu.</li>
+              <li><span class="font-mono-tech font-bold bg-emerald-700 text-white px-1.5 py-0.5 text-xs mr-1">[2]</span> Klik <strong>CETAK / PDF</strong> atau <strong>CETAK PRINTER THERMAL KASIR</strong>.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== BAB 4: TRANSAKSI KASIR HARIAN BERGAMBAR ==================== -->
+    <section id="bab4-kasir" data-section="kasir" class="space-y-5">
+      <div class="border-b-2 border-slate-900 pb-3">
+        <div class="font-mono-tech text-[11px] font-bold text-blue-700 uppercase">BAB 04 • TRANSAKSI KASIR HARIAN, PEMBAYARAN, RETUR &amp; TUTUP SHIFT</div>
+        <h2 class="text-2xl font-black text-slate-950">Panduan Visual Layar Kasir, Pembayaran &amp; Z-Report</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <article class="guide-card border border-slate-300 bg-white overflow-hidden" data-cat="kasir" data-keywords="bab 4 scan barcode keranjang diskon promo otomatis bayar sekarang end">
+          <div class="bg-slate-900 text-white px-4 py-2.5 flex items-center justify-between">
+            <span class="font-mono-tech text-xs font-extrabold text-emerald-400">BAB 4 • LANGKAH 1</span>
+            <span class="text-xs font-bold">Scan Barcode, Cek Diskon &amp; Total Tagihan</span>
+          </div>
+          <div class="p-4 space-y-3">
+            <img src="assets/guide/bab4_step1_scan_keranjang.png" alt="Bab 4 Langkah 1 - Scan Barcode & Keranjang Belanja" class="w-full border border-slate-200 cursor-zoom-in" onclick="openLightbox(this.src, this.alt)" />
+            <ul class="space-y-1 text-sm text-slate-700">
+              <li><span class="font-mono-tech font-bold bg-blue-700 text-white px-1.5 py-0.5 text-xs mr-1">[1]</span> Arahkan scanner ke barcode barang atau ketik kode/nama lalu tekan <strong>ENTER</strong>. Kolom <strong>DISKON</strong> otomatis menampilkan potongan manual atau promo aktif (<code class="font-mono-tech text-xs">0</code> jika tidak ada diskon).</li>
+              <li><span class="font-mono-tech font-bold bg-amber-600 text-white px-1.5 py-0.5 text-xs mr-1">[2]</span> Cek <strong>TOTAL TAGIHAN</strong> &amp; ringkasan diskon di panel kanan, lalu tekan <span class="font-mono-tech font-bold bg-emerald-700 text-white px-1.5 py-0.5 text-xs mx-0.5">[3]</span> <strong>[END] BAYAR SEKARANG</strong>.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="guide-card border border-slate-300 bg-white overflow-hidden" data-cat="kasir" data-keywords="bab 4 pembayaran tunai qris debit edc split payment kembalian cetak struk">
+          <div class="bg-slate-900 text-white px-4 py-2.5 flex items-center justify-between">
+            <span class="font-mono-tech text-xs font-extrabold text-emerald-400">BAB 4 • LANGKAH 2</span>
+            <span class="text-xs font-bold">Pembayaran Tunai / QRIS / Split &amp; Cetak Struk</span>
+          </div>
+          <div class="p-4 space-y-3">
+            <img src="assets/guide/bab4_step2_pembayaran.png" alt="Bab 4 Langkah 2 - Modal Pembayaran Transaksi" class="w-full border border-slate-200 cursor-zoom-in" onclick="openLightbox(this.src, this.alt)" />
+            <ul class="space-y-1 text-sm text-slate-700">
+              <li><span class="font-mono-tech font-bold bg-blue-700 text-white px-1.5 py-0.5 text-xs mr-1">[1]</span> Pilih metode bayar: <strong>[F1] TUNAI</strong>, <strong>[F2] QRIS</strong>, <strong>[F3] DEBIT/EDC</strong>, atau <strong>[F4] SPLIT</strong> (gabungan tunai + non-tunai).</li>
+              <li><span class="font-mono-tech font-bold bg-amber-600 text-white px-1.5 py-0.5 text-xs mr-1">[2]</span> Masukkan nominal uang diterima (atau klik tombol cepat <em>Uang Pas / Rp 50.000 / Rp 100.000</em>) -> kembalian langsung terhitung otomatis.</li>
+              <li><span class="font-mono-tech font-bold bg-emerald-700 text-white px-1.5 py-0.5 text-xs mr-1">[3]</span> Tekan <strong>[ENTER] SELESAI TRANSAKSI</strong> untuk mencetak struk thermal &amp; membuka laci kasir otomatis.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="guide-card border border-slate-300 bg-white overflow-hidden" data-cat="kasir" data-keywords="bab 4 retur penjualan barang kembali nomor faktur struk inv">
+          <div class="bg-slate-900 text-white px-4 py-2.5 flex items-center justify-between">
+            <span class="font-mono-tech text-xs font-extrabold text-emerald-400">BAB 4 • LANGKAH 3</span>
+            <span class="text-xs font-bold">Proses Retur Penjualan (Pengembalian Barang)</span>
+          </div>
+          <div class="p-4 space-y-3">
+            <img src="assets/guide/bab4_step3_retur_barang.png" alt="Bab 4 Langkah 3 - Modal Retur Penjualan" class="w-full border border-slate-200 cursor-zoom-in" onclick="openLightbox(this.src, this.alt)" />
+            <ul class="space-y-1 text-sm text-slate-700">
+              <li><span class="font-mono-tech font-bold bg-blue-700 text-white px-1.5 py-0.5 text-xs mr-1">[1]</span> Klik tombol <strong>RETUR</strong> di header atas, lalu scan barcode struk atau ketik <strong>Nomor Faktur</strong> (<code class="font-mono-tech text-xs">INV-...</code>) dan tekan <strong>[ENTER] CARI</strong>.</li>
+              <li>Pilih item dan jumlah yang diretur. Stok barang otomatis kembali ke gudang, dan nilai pengembalian otomatis tercatat di laporan shift.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="guide-card border border-slate-300 bg-white overflow-hidden" data-cat="kasir" data-keywords="bab 4 tutup shift z-report blind count uang fisik laci kasir selisih f10">
+          <div class="bg-slate-900 text-white px-4 py-2.5 flex items-center justify-between">
+            <span class="font-mono-tech text-xs font-extrabold text-emerald-400">BAB 4 • LANGKAH 4</span>
+            <span class="text-xs font-bold">Tutup Shift Kasir (Blind Count) &amp; Cetak Z-Report</span>
+          </div>
+          <div class="p-4 space-y-3">
+            <img src="assets/guide/bab4_step4_tutup_shift.png" alt="Bab 4 Langkah 4 - Tutup Shift & Laporan Z-Report" class="w-full border border-slate-200 cursor-zoom-in" onclick="openLightbox(this.src, this.alt)" />
+            <ul class="space-y-1 text-sm text-slate-700">
+              <li><span class="font-mono-tech font-bold bg-blue-700 text-white px-1.5 py-0.5 text-xs mr-1">[1]</span> Saat pergantian kasir atau tutup toko, tekan <strong>[F10] TUTUP SHIFT</strong> lalu hitung &amp; masukkan <strong>Uang Fisik di Laci</strong> (bisa per pecahan Rp 100rb–Rp 1rb atau langsung total).</li>
+              <li><span class="font-mono-tech font-bold bg-rose-700 text-white px-1.5 py-0.5 text-xs mr-1">[2]</span> Klik <strong>TUTUP SHIFT &amp; HITUNG SELISIH</strong>. Sistem otomatis menghitung selisih kas (pas/kurang/lebih) dan mencetak <strong>Struk Z-Report</strong>.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== BAB 5: PEMBELIAN, STOK KRITIS, PROMO & LABA RUGI ==================== -->
+    <section id="bab5-manajemen" data-section="admin" class="space-y-5">
+      <div class="border-b-2 border-slate-900 pb-3">
+        <div class="font-mono-tech text-[11px] font-bold text-blue-700 uppercase">BAB 05 • PEMBELIAN SUPPLIER, RE-ORDER WA, PROMO &amp; LABA RUGI NERACA</div>
+        <h2 class="text-2xl font-black text-slate-950">Kontrol Stok, Audit Harga, Promo Otomatis &amp; Laporan Keuangan</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <article class="guide-card border border-slate-300 bg-white overflow-hidden" data-cat="admin" data-keywords="bab 5 barang masuk po pembelian kulakan supplier tempo hutang hpp moving average expired batch">
+          <div class="bg-slate-900 text-white px-4 py-2.5 flex items-center justify-between">
+            <span class="font-mono-tech text-xs font-extrabold text-emerald-400">BAB 5 • LANGKAH 1</span>
+            <span class="text-xs font-bold">Barang Masuk / PO Supplier &amp; Update HPP Otomatis</span>
+          </div>
+          <div class="p-4 space-y-3">
+            <img src="assets/guide/bab5_step1_pembelian.png" alt="Bab 5 Langkah 1 - Barang Masuk / PO Supplier" class="w-full border border-slate-200 cursor-zoom-in" onclick="openLightbox(this.src, this.alt)" />
+            <ul class="space-y-1 text-sm text-slate-700">
+              <li><span class="font-mono-tech font-bold bg-blue-700 text-white px-1.5 py-0.5 text-xs mr-1">[1]</span> Buka menu <strong>BARANG MASUK / PO</strong> -> pilih Supplier, status bayar (<strong>Lunas</strong> atau <strong>Hutang / Tempo</strong>), lalu scan barang kulakan beserta <strong>No. Batch &amp; Tgl Expired</strong>.</li>
+              <li>Sistem otomatis menghitung ulang <strong>HPP (Moving Average Cost)</strong> dan memberi peringatan merah jika harga beli baru menyamai atau melebihi harga jual.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="guide-card border border-slate-300 bg-white overflow-hidden" data-cat="admin" data-keywords="bab 5 stok kritis menipis habis re-order sales whatsapp wa salah harga hpp naik expired fefo">
+          <div class="bg-slate-900 text-white px-4 py-2.5 flex items-center justify-between">
+            <span class="font-mono-tech text-xs font-extrabold text-emerald-400">BAB 5 • LANGKAH 2</span>
+            <span class="text-xs font-bold">Stok Kritis, Re-Order WA &amp; Audit Salah Harga</span>
+          </div>
+          <div class="p-4 space-y-3">
+            <img src="assets/guide/bab5_step2_stok_kritis.png" alt="Bab 5 Langkah 2 - Stok Kritis, Re-Order WA & Audit Salah Harga" class="w-full border border-slate-200 cursor-zoom-in" onclick="openLightbox(this.src, this.alt)" />
+            <ul class="space-y-1 text-sm text-slate-700">
+              <li><span class="font-mono-tech font-bold bg-rose-700 text-white px-1.5 py-0.5 text-xs mr-1">[1]</span> Cek 3 tab audit sekaligus: <strong>Re-Order ke Sales</strong>, <strong>Salah Harga / HPP Naik</strong>, dan <strong>Tanggal Kadaluarsa (FEFO)</strong>.</li>
+              <li><span class="font-mono-tech font-bold bg-emerald-700 text-white px-1.5 py-0.5 text-xs mr-1">[2]</span> Klik <strong>ORDER WA</strong> 1-klik untuk mengirim pesan pemesanan otomatis ke WhatsApp sales terkait.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="guide-card border border-slate-300 bg-white overflow-hidden" data-cat="admin" data-keywords="bab 5 promo diskon otomatis periode harga coret beli x gratis y cari barang target">
+          <div class="bg-slate-900 text-white px-4 py-2.5 flex items-center justify-between">
+            <span class="font-mono-tech text-xs font-extrabold text-emerald-400">BAB 5 • LANGKAH 3</span>
+            <span class="text-xs font-bold">Buat Promo &amp; Diskon Produk Periode Otomatis</span>
+          </div>
+          <div class="p-4 space-y-3">
+            <img src="assets/guide/bab5_step3_promo_diskon.png" alt="Bab 5 Langkah 3 - Promo & Diskon Otomatis" class="w-full border border-slate-200 cursor-zoom-in" onclick="openLightbox(this.src, this.alt)" />
+            <ul class="space-y-1 text-sm text-slate-700">
+              <li><span class="font-mono-tech font-bold bg-blue-700 text-white px-1.5 py-0.5 text-xs mr-1">[1]</span> Buka menu <strong>PROMO &amp; DISKON</strong> -> klik <strong>BUAT PROMO BARU</strong> -> pilih skema (<em>Diskon Produk Periode</em>, <em>Beli X Gratis Y</em>, atau <em>Min. Belanja</em>).</li>
+              <li><span class="font-mono-tech font-bold bg-amber-600 text-white px-1.5 py-0.5 text-xs mr-1">[2]</span> Ketik nama/kode di form pencarian barang target, tentukan nominal/persen potongan &amp; tanggal berlaku -> simpan. Diskon otomatis muncul di kolom <strong>DISKON</strong> keranjang kasir.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="guide-card border border-slate-300 bg-white overflow-hidden" data-cat="admin" data-keywords="bab 5 laporan laba rugi neraca aset stok utang supplier ekuitas fast moving dead stock export csv">
+          <div class="bg-slate-900 text-white px-4 py-2.5 flex items-center justify-between">
+            <span class="font-mono-tech text-xs font-extrabold text-emerald-400">BAB 5 • LANGKAH 4</span>
+            <span class="text-xs font-bold">Laporan Laba Rugi, Neraca &amp; Fast/Dead Stock</span>
+          </div>
+          <div class="p-4 space-y-3">
+            <img src="assets/guide/bab5_step4_laba_rugi.png" alt="Bab 5 Langkah 4 - Laporan Laba Rugi & Ringkasan Neraca" class="w-full border border-slate-200 cursor-zoom-in" onclick="openLightbox(this.src, this.alt)" />
+            <ul class="space-y-1 text-sm text-slate-700">
+              <li><span class="font-mono-tech font-bold bg-blue-700 text-white px-1.5 py-0.5 text-xs mr-1">[1]</span> Buka <strong>LAPORAN LABA RUGI</strong> untuk melihat <strong>Laba Bersih</strong>, <strong>Ringkasan Neraca Real-Time</strong> (Aset Stok, Kas, Utang Supplier, Ekuitas), serta <strong>Top 15 Fast-Moving</strong> &amp; <strong>Dead Stock</strong>.</li>
+              <li><span class="font-mono-tech font-bold bg-emerald-700 text-white px-1.5 py-0.5 text-xs mr-1">[2]</span> Klik <strong>EXPORT CSV P&amp;L</strong> kapan saja untuk mengunduh laporan rapi ke Excel.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 4: APK ANDROID SCANNER ==================== -->
+    <section id="apk-scanner" data-section="apk" class="space-y-5">
+      <div class="border-b-2 border-slate-900 pb-3">
+        <div class="font-mono-tech text-[11px] font-bold text-blue-700 uppercase">BAGIAN 04 • COMPANION APP ANDROID</div>
+        <h2 class="text-2xl font-black text-slate-950">Panduan APK POS SIGER SCANNER (Input Cepat &amp; Opname Berjalan)</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <article class="guide-card border border-slate-300 bg-white p-5" data-cat="apk" data-keywords="apk android scan qr server koneksi ip pin wifi">
+          <div class="font-mono-tech text-[11px] font-extrabold text-blue-700 mb-1">01 / KONEKSI 2 DETIK</div>
+          <h3 class="font-extrabold text-base text-slate-950">Hubungkan HP via Scan QR Server</h3>
+          <p class="mt-2 text-sm text-slate-700">Pastikan HP dan PC Server berada di Wi-Fi yang sama. Buka APK <strong>POS SIGER SCANNER</strong> -> tekan <strong>SCAN QR SERVER</strong> -> arahkan ke QR Code di Pengaturan PC Server -> masukkan PIN Admin/Supervisor -> langsung terhubung!</p>
+        </article>
+
+        <article class="guide-card border border-slate-300 bg-white p-5" data-cat="apk" data-keywords="input barang cepat kamera beep satuan strip botol box update harga belum ada harga">
+          <div class="font-mono-tech text-[11px] font-extrabold text-emerald-700 mb-1">02 / TAB INPUT PRODUK</div>
+          <h3 class="font-extrabold text-base text-slate-950">Input Barang &amp; Update Harga/Stok</h3>
+          <p class="mt-2 text-sm text-slate-700">Tekan <strong>BUKA KAMERA SCAN BARCODE</strong> (kamera otomatis mati setelah <em>BEEP</em> agar baterai irit). Jika barang baru, nama otomatis dibantu kamus 1.700+ produk + pilih satuan cepat (<em>Pcs / Strip / Botol / Box</em>). Jika barang sudah ada di server, otomatis masuk <strong>Mode Update Harga &amp; Stok</strong>.</p>
+        </article>
+
+        <article class="guide-card border border-slate-300 bg-white p-5" data-cat="apk" data-keywords="stok opname berjalan fisik selisih aman kasir buka expired">
+          <div class="font-mono-tech text-[11px] font-extrabold text-amber-700 mb-1">03 / TAB OPNAME</div>
+          <h3 class="font-extrabold text-base text-slate-950">Stok Opname Berjalan (Anti-Bentrok)</h3>
+          <p class="mt-2 text-sm text-slate-700">Buka tab <strong>OPNAME</strong> -> scan barcode di rak (atau cari nama obat) -> langsung ketik angka <strong>Stok Fisik</strong> (misal <code class="font-mono-tech text-xs bg-slate-100 px-1">23</code>) -> tekan <strong>SIMPAN OPNAME</strong>. Aman dipakai bahkan saat toko tetap buka &amp; kasir melayani pembeli!</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 5: TROUBLESHOOTING ==================== -->
+    <section id="troubleshoot" data-section="troubleshoot" class="space-y-4">
+      <div class="border-b-2 border-slate-900 pb-3">
+        <div class="font-mono-tech text-[11px] font-bold text-rose-700 uppercase">BAGIAN 05 • SOLUSI CEPAT</div>
+        <h2 class="text-2xl font-black text-slate-950">Troubleshooting Lapangan</h2>
+      </div>
+
+      <div class="space-y-2.5">
+        <details class="guide-card border border-slate-300 bg-white p-4" data-cat="troubleshoot" data-keywords="hp tidak bisa konek firewall port 45455 lan client offline setup-lan-siger">
+          <summary class="font-extrabold text-sm text-slate-950 cursor-pointer flex items-center justify-between">
+            <span>HP Scanner atau PC Kasir 2 tidak bisa terhubung ke PC Server?</span>
+            <span class="font-mono-tech text-xs text-blue-700">[BUKA]</span>
+          </summary>
+          <div class="mt-3 pt-3 border-t border-slate-200 text-sm text-slate-700 space-y-1.5">
+            <p>1. Pastikan PC Server, Kasir 2, dan HP berada di <strong>Wi-Fi / Router yang sama</strong>.</p>
+            <p>2. Di PC Server Windows, klik kanan file <code class="font-mono-tech text-xs bg-slate-100 px-1">setup-lan-siger.bat</code> lalu pilih <strong>Run as administrator</strong> — script otomatis membuka Firewall port <code class="font-mono-tech text-xs bg-slate-100 px-1">45455</code>, mengubah jaringan ke <em>Private</em>, dan menampilkan IP Server terbaru.</p>
+            <p>3. Jika IP Server berubah karena router restart, cukup scan ulang <strong>QR Code Server</strong> di menu Pengaturan PC Server.</p>
+          </div>
+        </details>
+
+        <details class="guide-card border border-slate-300 bg-white p-4" data-cat="troubleshoot" data-keywords="printer thermal tidak mencetak spooler usb kertas 58mm xlite">
+          <summary class="font-extrabold text-sm text-slate-950 cursor-pointer flex items-center justify-between">
+            <span>Printer Thermal tidak mau mencetak struk?</span>
+            <span class="font-mono-tech text-xs text-blue-700">[BUKA]</span>
+          </summary>
+          <div class="mt-3 pt-3 border-t border-slate-200 text-sm text-slate-700 space-y-1.5">
+            <p>1. Cek kabel USB &amp; pastikan lampu indikator printer menyala (kertas thermal tidak terbalik).</p>
+            <p>2. Masuk <strong>Admin [F9] -> Pengaturan</strong> -> klik <strong>DETEKSI PRINTER</strong> -> klik nama printer Anda -> klik <strong>SIMPAN PENGATURAN</strong> -> uji dengan <strong>TES CETAK STRUK</strong>.</p>
+            <p>3. Pada Windows X-Lite, pastikan layanan <strong>Print Spooler</strong> dalam kondisi aktif (otomatis dicek oleh <code class="font-mono-tech text-xs bg-slate-100 px-1">setup-lan-siger.bat</code>).</p>
+          </div>
+        </details>
+
+        <details class="guide-card border border-slate-300 bg-white p-4" data-cat="troubleshoot" data-keywords="pindah pc komputer rusak restore database backup db">
+          <summary class="font-extrabold text-sm text-slate-950 cursor-pointer flex items-center justify-between">
+            <span>Bagaimana cara memindahkan data jika ganti komputer baru?</span>
+            <span class="font-mono-tech text-xs text-blue-700">[BUKA]</span>
+          </summary>
+          <div class="mt-3 pt-3 border-t border-slate-200 text-sm text-slate-700 space-y-1.5">
+            <p>1. Di PC lama, buka <strong>Pengaturan -> BUKA FOLDER BACKUP (FLASHDISK)</strong> lalu salin file <code class="font-mono-tech text-xs bg-slate-100 px-1">.db</code> terbaru ke flashdisk.</p>
+            <p>2. Di PC baru, install POS SIGER PRO, buka <strong>Pengaturan -> Cadangan &amp; Pemulihan</strong>, masukkan path file <code class="font-mono-tech text-xs bg-slate-100 px-1">.db</code> dari flashdisk lalu klik <strong>RESTORE</strong>. Seluruh produk, stok, member, dan riwayat penjualan langsung kembali utuh.</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== FOOTER SUPPORT ==================== -->
+  <footer class="bg-slate-950 text-slate-300 border-t border-slate-800 py-10 mt-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-wrap items-center justify-between gap-6">
+      <div class="flex items-center space-x-3">
+        <img src="assets/logo-siger.png" alt="POS SIGER PRO" class="w-10 h-10 object-contain" />
+        <div>
+          <div class="font-black text-white text-base">POS SIGER PRO — IDNACODE-DEV</div>
+          <div class="font-mono-tech text-xs text-slate-400">Andi Prayogo • Kab. Lampung Tengah • Support Resmi</div>
+        </div>
+      </div>
+      <div class="flex flex-wrap items-center gap-3 no-print">
+        <a href="index.html" class="px-4 py-2 text-xs font-mono-tech font-bold border border-slate-700 text-slate-200 hover:bg-slate-900">HALAMAN UTAMA</a>
+        <a
+          href="https://wa.me/6285709560357?text=Halo%20IDNACODE-DEV%2C%20saya%20butuh%20bantuan%20POS%20SIGER%20PRO."
+          target="_blank"
+          rel="noopener"
+          class="px-4 py-2 text-xs font-mono-tech font-bold bg-emerald-700 hover:bg-emerald-600 text-white border border-emerald-500"
+        >
+          HUBUNGI WA: 0857-0956-0357
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== IMAGE ZOOM LIGHTBOX ==================== -->
+  <div id="lightbox" class="hidden fixed inset-0 z-50 bg-slate-950/90 p-4 flex items-center justify-center cursor-zoom-out no-print">
+    <img id="lightbox-img" src="" alt="Preview" class="max-w-full max-h-[92vh] border-2 border-white shadow-2xl" />
+  </div>
+
+  <script>
+    (function () {
+      const searchInput = document.getElementById("guide-search");
+      const clearBtn = document.getElementById("clear-search");
+      const searchCount = document.getElementById("search-count");
+      const catButtons = Array.from(document.querySelectorAll(".cat-btn"));
+      const cards = Array.from(document.querySelectorAll(".guide-card"));
+      const sections = Array.from(document.querySelectorAll("main > section"));
+      let activeCat = "all";
+
+      function applyFilter() {
+        const q = (searchInput.value || "").trim().toLowerCase();
+        clearBtn.classList.toggle("hidden", !q);
+        let visibleCount = 0;
+
+        cards.forEach((card) => {
+          const cat = card.getAttribute("data-cat") || "";
+          const kw = (card.getAttribute("data-keywords") || "").toLowerCase();
+          const txt = (card.innerText || "").toLowerCase();
+          const catOk = activeCat === "all" || cat === activeCat;
+          const qOk = !q || kw.includes(q) || txt.includes(q);
+          const show = catOk && qOk;
+          card.classList.toggle("hidden", !show);
+          if (show) visibleCount++;
+        });
+
+        sections.forEach((sec) => {
+          const hasVisible = sec.querySelectorAll(".guide-card:not(.hidden)").length > 0;
+          sec.classList.toggle("hidden", !hasVisible);
+        });
+
+        if (q || activeCat !== "all") {
+          searchCount.textContent = `Menampilkan ${visibleCount} panduan yang cocok.`;
+          searchCount.classList.remove("hidden");
+        } else {
+          searchCount.classList.add("hidden");
+        }
+      }
+
+      searchInput.addEventListener("input", applyFilter);
+      clearBtn.addEventListener("click", () => {
+        searchInput.value = "";
+        applyFilter();
+        searchInput.focus();
+      });
+
+      catButtons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activeCat = btn.getAttribute("data-cat") || "all";
+          catButtons.forEach((b) => {
+            const isAct = b === btn;
+            b.classList.toggle("bg-slate-900", isAct);
+            b.classList.toggle("text-white", isAct);
+            b.classList.toggle("border-slate-900", isAct);
+            b.classList.toggle("bg-white", !isAct);
+            b.classList.toggle("text-slate-700", !isAct);
+            b.classList.toggle("border-slate-300", !isAct);
+          });
+          applyFilter();
+        });
+      });
+
+      // Lightbox zoom for annotated screenshots
+      const lightbox = document.getElementById("lightbox");
+      const lightboxImg = document.getElementById("lightbox-img");
+      document.querySelectorAll(".zoomable").forEach((img) => {
+        img.addEventListener("click", () => {
+          lightboxImg.src = img.src;
+          lightbox.classList.remove("hidden");
+        });
+      });
+      lightbox.addEventListener("click", () => lightbox.classList.add("hidden"));
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") lightbox.classList.add("hidden");
+      });
+    })();
+  </script>
+</body>
+</html>

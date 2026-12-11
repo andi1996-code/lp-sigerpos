@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panduan Fitur & Cara Pakai - SIGER POS ANDROID / LITE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    .top-switcher {
+      background: #020617;
+      border-bottom: 1px solid #1E293B;
+      padding: 10px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+    .top-switcher-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .top-switcher a {
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 3px;
+      transition: all 0.15s ease;
+    }
+    .sw-home { color: #CBD5E1; border: 1px solid #334155; background: #0F172A; }
+    .sw-home:hover { color: #FFFFFF; border-color: #64748B; }
+    .sw-tabs { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+    .sw-tab { color: #CBD5E1; border: 1px solid #334155; background: #0F172A; }
+    .sw-tab:hover { color: #FFFFFF; background: #1E293B; }
+    .sw-tab-active { color: #FFFFFF; background: #FF6542; border: 1px solid #FF6542; }
+
+    :root {
+      --navy: #0F172A;
+      --navy-soft: #1E293B;
+      --cta: #FF6542;
+      --emerald: #059669;
+      --amber: #D97706;
+      --crimson: #DC2626;
+      --bg: #F8FAFC;
+      --surface: #FFFFFF;
+      --border: #CBD5E1;
+      --text: #0F172A;
+      --muted: #475569;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+
+    /* Top Header */
+    .hero {
+      background: var(--navy);
+      color: #FFFFFF;
+      padding: 36px 20px 32px;
+      border-bottom: 4px solid var(--cta);
+    }
+    .hero-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+    }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255, 101, 66, 0.18);
+      color: #FFB4A2;
+      border: 1px solid var(--cta);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 6px;
+      margin-bottom: 12px;
+    }
+    .hero h1 {
+      font-size: clamp(24px, 4vw, 36px);
+      font-weight: 700;
+      letter-spacing: -0.4px;
+      margin-bottom: 8px;
+    }
+    .hero p {
+      color: #CBD5E1;
+      font-size: 15px;
+      max-width: 720px;
+    }
+    .hero-stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 20px;
+    }
+    .hero-stat {
+      background: var(--navy-soft);
+      border: 1px solid #334155;
+      border-radius: 8px;
+      padding: 8px 14px;
+      font-size: 12px;
+      font-weight: 600;
+      color: #F1F5F9;
+    }
+    .hero-stat strong { color: #34D399; }
+
+    /* Sticky Search & Filter Bar */
+    .toolbar-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: #FFFFFF;
+      border-bottom: 1.5px solid var(--border);
+      padding: 14px 20px;
+    }
+    .toolbar {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .search-box {
+      flex: 1 1 280px;
+      position: relative;
+    }
+    .search-box input {
+      width: 100%;
+      padding: 10px 14px;
+      border: 1.4px solid var(--border);
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text);
+      outline: none;
+    }
+    .search-box input:focus {
+      border-color: var(--navy);
+    }
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .pill {
+      padding: 7px 12px;
+      border-radius: 7px;
+      border: 1.2px solid var(--border);
+      background: #F1F5F9;
+      color: var(--text);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.15s, color 0.15s;
+    }
+    .pill.active {
+      background: var(--navy);
+      color: #FFFFFF;
+      border-color: var(--navy);
+    }
+
+    /* Layout */
+    .container {
+      max-width: 1180px;
+      margin: 24px auto 64px;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: 250px 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    /* Sidebar TOC */
+    .toc {
+      position: sticky;
+      top: 84px;
+      background: var(--surface);
+      border: 1.2px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+    }
+    .toc-title {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+    .toc a {
+      display: block;
+      text-decoration: none;
+      color: var(--text);
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 6px 8px;
+      border-radius: 6px;
+      margin-bottom: 2px;
+    }
+    .toc a:hover {
+      background: #F1F5F9;
+      color: var(--cta);
+    }
+
+    /* Guide Cards */
+    .guide-list {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+    .guide-card {
+      background: var(--surface);
+      border: 1.2px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+      display: grid;
+      grid-template-columns: 250px 1fr;
+      gap: 24px;
+      align-items: start;
+      scroll-margin-top: 90px;
+    }
+    .guide-card.hidden { display: none; }
+
+    /* Phone Frame */
+    .phone-frame {
+      background: var(--navy);
+      padding: 8px;
+      border-radius: 20px;
+      border: 2px solid #334155;
+      cursor: zoom-in;
+      transition: transform 0.15s;
+    }
+    .phone-frame:hover { transform: translateY(-2px); }
+    .phone-frame img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 13px;
+      background: #FFFFFF;
+    }
+    .zoom-hint {
+      text-align: center;
+      font-size: 11px;
+      color: var(--muted);
+      margin-top: 8px;
+      font-weight: 600;
+    }
+
+    /* Card Content */
+    .cat-tag {
+      display: inline-block;
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      padding: 3px 8px;
+      border-radius: 5px;
+      margin-bottom: 8px;
+    }
+    .tag-kasir { background: rgba(255, 101, 66, 0.12); color: #C2410C; border: 1px solid rgba(255, 101, 66, 0.4); }
+    .tag-inventori { background: rgba(5, 150, 105, 0.12); color: #047857; border: 1px solid rgba(5, 150, 105, 0.4); }
+    .tag-promo { background: rgba(217, 119, 6, 0.12); color: #B45309; border: 1px solid rgba(217, 119, 6, 0.4); }
+    .tag-keamanan { background: rgba(15, 23, 42, 0.10); color: #0F172A; border: 1px solid rgba(15, 23, 42, 0.3); }
+
+    .guide-body h2 {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .guide-summary {
+      font-size: 13.5px;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+    .section-label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: var(--navy);
+      margin: 12px 0 6px;
+    }
+    .steps {
+      padding-left: 18px;
+      font-size: 13.5px;
+      color: var(--text);
+    }
+    .steps li {
+      margin-bottom: 6px;
+    }
+    .tip-box {
+      margin-top: 14px;
+      padding: 10px 12px;
+      background: #F1F5F9;
+      border-left: 4px solid var(--emerald);
+      border-radius: 6px;
+      font-size: 12.5px;
+      color: var(--navy);
+    }
+    .tip-box.warn {
+      background: #FEF2F2;
+      border-left-color: var(--crimson);
+      color: #991B1B;
+    }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.88);
+      z-index: 100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      cursor: zoom-out;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img {
+      max-height: 92vh;
+      max-width: 92vw;
+      border-radius: 14px;
+      border: 2px solid #FFFFFF;
+    }
+
+    .empty-state {
+      display: none;
+      text-align: center;
+      padding: 40px 20px;
+      background: #FFFFFF;
+      border: 1.2px solid var(--border);
+      border-radius: 12px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px 20px 40px;
+      font-size: 12px;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      background: #FFFFFF;
+    }
+
+    @media (max-width: 920px) {
+      .container { grid-template-columns: 1fr; }
+      .toc { display: none; }
+    }
+    @media (max-width: 640px) {
+      .guide-card { grid-template-columns: 1fr; padding: 16px; }
+      .phone-wrap { max-width: 240px; margin: 0 auto; }
+    }
+  </style>
+</head>
+<body>
+
+<nav class="top-switcher" aria-label="Navigasi Panduan SIGER POS">
+  <div class="top-switcher-inner">
+    <a href="../index.html" class="sw-home">&larr; BERANDA SIGERPOS.MY.ID</a>
+    <div class="sw-tabs">
+      <a href="../panduan.html" class="sw-tab">PANDUAN DESKTOP PRO (PC)</a>
+      <a href="./" class="sw-tab-active">PANDUAN ANDROID / LITE</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-badge">Dokumentasi Resmi Pengguna</div>
+    <h1>Panduan Fitur & Cara Pakai SIGER POS ANDROID PRO</h1>
+    <p>Aplikasi kasir ritel UMKM 100% offline berbasis Android. Dilengkapi manajemen stok, HPP otomatis, split payment, retur terotorisasi, buku kas, promo berperiode, membership poin, neraca keuangan, dan cetak label barcode.</p>
+    <div class="hero-stats">
+      <div class="hero-stat"><strong>100% Offline</strong> (SQLite Lokal)</div>
+      <div class="hero-stat"><strong>Free Trial 3 Hari</strong> Full Fitur</div>
+      <div class="hero-stat"><strong>Printer Thermal</strong> Bluetooth 58mm & 80mm</div>
+      <div class="hero-stat"><strong>16 Modul</strong> Siap Operasional Toko</div>
+    </div>
+  </div>
+</header>
+
+<div class="toolbar-wrap">
+  <div class="toolbar">
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Cari fitur atau tutorial (misal: split, retur, buku kas, order wa, barcode, backup)..." />
+    </div>
+    <div class="filter-pills" id="filterPills">
+      <button class="pill active" data-cat="all">Semua (16)</button>
+      <button class="pill" data-cat="kasir">Kasir & Shift</button>
+      <button class="pill" data-cat="inventori">Inventori & Kulakan</button>
+      <button class="pill" data-cat="promo">Promo & Member</button>
+      <button class="pill" data-cat="keamanan">Laporan & Keamanan</button>
+    </div>
+  </div>
+</div>
+
+<main class="container">
+  <aside class="toc">
+    <div class="toc-title">Daftar Modul</div>
+    <a href="#login-pin">1. Login PIN Owner & Kasir</a>
+    <a href="#opening-cash">2. Modal Awal Uang Laci</a>
+    <a href="#dashboard">3. Dashboard & KPI Toko</a>
+    <a href="#pos-kasir">4. Kasir POS & Hold/Recall</a>
+    <a href="#keranjang">5. Keranjang, Diskon & Desimal</a>
+    <a href="#split-payment">6. Pembayaran & Split Payment</a>
+    <a href="#buku-kas">7. Buku Kas (Petty Cash)</a>
+    <a href="#kulakan-po">8. Kulakan (PO) & HPP Otomatis</a>
+    <a href="#peringatan">9. Peringatan Stok, Harga & FEFO</a>
+    <a href="#mutasi-stok">10. Kartu Mutasi Stok & Excel</a>
+    <a href="#mesin-promo">11. Mesin Promo Berperiode</a>
+    <a href="#membership">12. Membership & Tukar Poin</a>
+    <a href="#neraca-owner">13. Neraca & Analitik Owner</a>
+    <a href="#label-barcode">14. Cetak Label Barcode & EAN-13</a>
+    <a href="#backup-rbac">15. Backup 1-Klik & Multi-User</a>
+    <a href="#trial-lisensi">16. Free Trial 3 Hari & Lisensi</a>
+  </aside>
+
+  <section class="guide-list" id="guideList">
+
+    <!-- 1. Login PIN -->
+    <article class="guide-card" id="login-pin" data-cat="keamanan" data-keywords="login pin owner kasir keamanan akses role">
+      <div class="phone-wrap">
+        <div class="phone-frame" onclick="openLightbox('images/01_login_pin.png')">
+          <img src="images/01_login_pin.png" alt="Layar Login PIN 2 Role" loading="lazy" />
+        </div>
+        <div class="zoom-hint">Ketuk gambar untuk memperbesar</div>
+      </div>
+      <div class="guide-body">
+        <span class="cat-tag tag-keamanan">Laporan & Keamanan</span>
+        <h2>1. Login PIN Owner & Kasir</h2>
+        <p class="guide-summary">Memisahkan hak akses antara Pemilik Toko (Owner) dan Pegawai (Kasir). Kasir hanya bisa mengakses menu Penjualan dan Tutup Shift, sehingga laporan laba dan pengaturan toko tetap aman.</p>
+        <div class="section-label">Cara Pakai</div>
+        <ol class="steps">
+          <li>Pilih tab role <strong>Owner</strong> atau <strong>Kasir</strong> di atas keypad angka.</li>
+          <li>Masukkan 6 digit PIN (PIN bawaan Owner: <code>123456</code>, Kasir: <code>111111</code>).</li>
+          <li>Aplikasi otomatis memverifikasi saat digit ke-6 ditekan.</li>
+        </ol>
+        <div class="tip-box"><strong>Tips:</strong> Segera ubah PIN bawaan di menu <strong>Setting</strong> dan tambahkan akun kasir terpisah di menu <strong>Manajemen Multi-User & RBAC</strong>.</div>
+      </div>
+    </article>
+
+    <!-- 2. Opening Cash -->
+    <article class="guide-card" id="opening-cash" data-cat="kasir" data-keywords="buka shift modal awal uang laci kembalian kasir">
+      <div class="phone-wrap">
+        <div class="phone-frame" onclick="openLightbox('images/02_opening_cash.png')">
+          <img src="images/02_opening_cash.png" alt="Modal Awal Uang Laci" loading="lazy" />
+        </div>
+        <div class="zoom-hint">Ketuk gambar untuk memperbesar</div>
+      </div>
+      <div class="guide-body">
+        <span class="cat-tag tag-kasir">Kasir & Shift</span>
+        <h2>2. Modal Awal Uang Laci (Buka Shift)</h2>
+        <p class="guide-summary">Mencatat uang kembalian awal di laci kasir sebelum memulai jualan harian agar perhitungan selisih kas saat Tutup Shift akurat 100%.</p>
+        <div class="section-label">Cara Pakai</div>
+        <ol class="steps">
+          <li>Ketuk nominal cepat (misal <strong>Rp 200.000</strong>) atau ketik nominal modal laci secara manual.</li>
+          <li>Tekan tombol <strong>Simpan Modal Laci & Masuk Kasir</strong>.</li>
+          <li>Shift harian aktif dan kasir siap memproses transaksi.</li>
+        </ol>
+        <div class="tip-box"><strong>Validasi Keamanan:</strong> Sistem menolak transaksi checkout apabila shift kasir belum dibuka.</div>
+      </div>
+    </article>
+
+    <!-- 3. Dashboard -->
+    <article class="guide-card" id="dashboard" data-cat="keamanan" data-keywords="dashboard omzet laba bersih kpi stok kritis menu utama">
+      <div class="phone-wrap">
+        <div class="phone-frame" onclick="openLightbox('images/03_dashboard.png')">
+          <img src="images/03_dashboard.png" alt="Dashboard Utama Owner" loading="lazy" />
+        </div>
+        <div class="zoom-hint">Ketuk gambar untuk memperbesar</div>
+      </div>
+      <div class="guide-body">
+        <span class="cat-tag tag-keamanan">Laporan & Keamanan</span>
+        <h2>3. Dashboard Utama & Aksi Cepat</h2>
+        <p class="guide-summary">Pusat kendali pemilik toko: menampilkan Omzet Hari Ini, Laba Bersih & Margin, Jumlah Nota, Omzet Bulan Ini, status printer Bluetooth, peringatan stok kritis, dan tombol pintasan ke seluruh modul.</p>
+        <div class="section-label">Cara Pakai</div>
+        <ol class="steps">
+          <li>Pantau 4 kartu KPI utama di bagian atas untuk melihat performa toko secara real-time.</li>
+          <li>Gulir ke bagian <strong>Aksi Cepat & Menu Manajemen</strong> untuk membuka Kasir, Katalog, Buku Kas, Kulakan PO, Peringatan, Promo, Member, Neraca, dan Cetak Barcode.</li>
+          <li>Tarik layar ke bawah (pull-to-refresh) atau tekan ikon segarkan di kanan atas untuk memperbarui metrik.</li>
+        </ol>
+      </div>
+    </article>
+
+    <!-- 4. Kasir POS -->
+    <article class="guide-card" id="pos-kasir" data-cat="kasir" data-keywords="kasir pos transaksi jualan hold recall antrean scan barcode">
+      <div class="phone-wrap">
+        <div class="phone-frame" onclick="openLightbox('images/04_pos_kasir.png')">
+          <img src="images/04_pos_kasir.png" alt="Layar Kasir POS" loading="lazy" />
+        </div>
+        <div class="zoom-hint">Ketuk gambar untuk memperbesar</div>
+      </div>
+      <div class="guide-body">
+        <span class="cat-tag tag-kasir">Kasir & Shift</span>
+        <h2>4. Kasir POS, Scanner & Hold/Recall Antrean</h2>
+        <p class="guide-summary">Layar transaksi cepat untuk memilih produk lewat sentuhan, pencarian teks, atau kamera barcode. Mendukung <strong>Hold & Recall</strong> agar kasir bisa menahan transaksi pelanggan yang masih mengambil barang tambahan.</p>
+        <div class="section-label">Cara Pakai</div>
+        <ol class="steps">
+          <li>Ketuk tombol <strong>+ Pilih</strong> pada produk atau tekan ikon <strong>Scanner Barcode</strong> di kanan atas.</li>
+          <li>Jika pelanggan belum selesai belanja, tekan ikon <strong>Pause (Hold)</strong> di kanan atas, beri nama pelanggan, lalu simpan antrean.</li>
+          <li>Untuk memanggil antrean kembali, tekan ikon <strong>Pause</strong> lagi lalu pilih <strong>Panggil</strong> (1-tap).</li>
+          <li>Tekan tombol <strong>Ke Keranjang</strong> di bagian bawah untuk memeriksa rincian belanja.</li>
+        </ol>
+      </div>
+    </article>
+
+    <!-- 5. Keranjang -->
+    <article class="guide-card" id="keranjang" data-cat="kasir" data-keywords="keranjang diskon item qty desimal timbangan grosir multi satuan member">
+      <div class="phone-wrap">
+        <div class="phone-frame" onclick="openLightbox('images/05_cart.png')">
+          <img src="images/05_cart.png" alt="Keranjang Belanja" loading="lazy" />
+        </div>
+        <div class="zoom-hint">Ketuk gambar untuk memperbesar</div>
+      </div>
+      <div class="guide-body">
+        <span class="cat-tag tag-kasir">Kasir & Shift</span>
+        <h2>5. Keranjang: Diskon Item, Qty Desimal & Multi-Satuan</h2>
+        <p class="guide-summary">Mengatur rincian item sebelum bayar: mendukung qty pecahan/timbangan (misal <code>0.25</code> atau <code>1.5 Kg</code>), diskon per item, harga grosir otomatis, konversi satuan besar (Box/Dus ke Base Unit), promo otomatis, dan tukar poin member.</p>
+        <div class="section-label">Cara Pakai</div>
+        <ol class="steps">
+          <li>Ketuk angka jumlah barang di stepper <code>- 1 +</code> untuk memasukkan qty desimal (contoh: <code>1.5</code>).</li>
+          <li>Ketuk baris <strong>Diskon Item</strong> untuk memberi potongan khusus pada barang tertentu.</li>
+          <li>Ketuk badge tipe harga (misal <code>ECERAN</code>) untuk berpindah ke harga <strong>GROSIR</strong>, <strong>MEMBER</strong>, atau satuan besar (<strong>DUS/BOX</strong>).</li>
+          <li>Ketuk <strong>+ Pilih Member / Tukar Poin</strong> jika pelanggan terdaftar sebagai member.</li>
+          <li>Tekan <strong>LANJUT PEMBAYARAN</strong>.</li>
+        </ol>
+      </div>
+    </article>
+
+    <!-- 6. Split Payment -->
+    <article class="guide-card" id="split-payment" data-cat="kasir" data-keywords="pembayaran bayar tunai qris transfer debit split payment gabungan kembalian struk">
+      <div class="phone-wrap">
+        <div class="phone-frame" onclick="openLightbox('images/06_payment_split.png')">
+          <img src="images/06_payment_split.png" alt="Pembayaran Gabungan Split Payment" loading="lazy" />
+        </div>
+        <div class="zoom-hint">Ketuk gambar untuk memperbesar</div>
+      </div>
+      <div class="guide-body">
+        <span class="cat-tag tag-kasir">Kasir & Shift</span>
+        <h2>6. Pembayaran Tunai, Non-Tunai & Split Payment</h2>
+        <p class="guide-summary">Mendukung pembayaran <strong>Tunai</strong>, <strong>QRIS</strong>, <strong>Transfer</strong>, <strong>Debit</strong>, serta <strong>Split Payment</strong> (gabungan Tunai + Non-Tunai dalam satu nota) dengan kalkulasi kembalian otomatis dan cetak struk Bluetooth.</p>
+        <div class="section-label">Cara Pakai</div>
+        <ol class="steps">
+          <li>Pilih metode bayar utama (misal <strong>TUNAI</strong> untuk uang pas/pecahan cepat, atau <strong>SPLIT</strong> untuk pembayaran gabungan).</li>
+          <li>Pada mode <strong>SPLIT</strong>, masukkan nominal <strong>Bagian 1: Tunai</strong>—sisa tagihan otomatis terisi ke <strong>Bagian 2 (QRIS / Transfer / Debit)</strong>.</li>
+          <li>Isi nomor referensi opsional, lalu tekan <strong>SELESAIKAN TRANSAKSI</strong>.</li>
+          <li>Pada dialog sukses, tekan <strong>Cetak Struk</strong> untuk mencetak ke printer thermal Bluetooth.</li>
+        </ol>
+        <div class="tip-box"><strong>Retur & Void:</strong> Untuk membatalkan nota atau retur sebagian barang, buka <strong>Riwayat Transaksi</strong>, pilih nota, lalu lakukan Retur/Void dengan otorisasi PIN Owner.</div>
+      </div>
+    </article>
+
+    <!-- 7. Buku Kas -->
+    <article class="guide-card" id="buku-kas" data-cat="kasir" data-keywords="buku kas petty cash kas masuk kas keluar tutup shift operasional">
+      <div class="phone-wrap">
+        <div class="phone-frame" onclick="openLightbox('images/07_cash_book.png')">
+          <img src="images/07_cash_book.png" alt="Buku Kas Operasional" loading="lazy" />
+        </div>
+        <div class="zoom-hint">Ketuk gambar untuk memperbesar</div>
+      </div>
+      <div class="guide-body">
+        <span class="cat-tag tag-kasir">Kasir & Shift</span>
+        <h2>7. Buku Kas Operasional (Petty Cash)</h2>
+        <p class="guide-summary">Mencatat arus kas masuk/keluar non-penjualan harian (misal beli plastik kresek, galon, bensin, atau tambah uang receh). Seluruh catatan otomatis masuk ke hitungan kas diharapkan saat Tutup Shift.</p>
+        <div class="section-label">Cara Pakai</div>
+        <ol class="steps">
+          <li>Buka <strong>Buku Kas</strong> dari Dashboard atau ikon dompet di layar <strong>Tutup Shift</strong>.</li>
+          <li>Tekan <strong>KAS MASUK</strong> atau <strong>KAS KELUAR</strong>, masukkan nominal rupiah dan keterangan pengeluaran/pemasukan.</li>
+          <li>Tekan ikon <strong>Printer</strong> di sebelah kanan item untuk mencetak Slip Kas ke printer thermal.</li>
+        </ol>
+      </div>
+    </article>
+
+    <!-- 8. Kulakan PO -->
+    <article class="guide-card" id="kulakan-po" data-cat="inventori" data-keywords="supplier kulakan po barang masuk pembelian hutang tempo hpp moving average cost">
+      <div class="phone-wrap">
+        <div class="phone-frame" onclick="openLightbox('images/08_purchasing.png')">
+          <img src="images/08_purchasing.png" alt="Pembelian dan Master Supplier" loading="lazy" />
+        </div>
+        <div class="zoom-hint">Ketuk gambar untuk memperbesar</div>
+      </div>
+      <div class="guide-body">
+        <span class="cat-tag tag-inventori">Inventori & Kulakan</span>
+        <h2>8. Master Supplier & Barang Masuk (PO)</h2>
+        <p class="guide-summary">Mencatat faktur kulakan <strong>Lunas</strong> maupun <strong>Hutang Tempo</strong>. Sistem otomatis menambah stok, menghitung ulang HPP dengan metode <em>Moving Average Cost</em>, mencatat batch/expired, dan memberi peringatan merah jika harga beli menyamai/melebihi harga jual.</p>
+        <div class="section-label">Cara Pakai</div>
+        <ol class="steps">
+          <li>Buka tab <strong>Master Supplier</strong> lalu tekan <strong>+ Supplier</strong> untuk menyimpan nama distributor dan nomor WhatsApp sales.</li>
+          <li>Pindah ke tab <strong>Barang Masuk (PO)</strong>, tekan <strong>+ Barang Masuk</strong>, pilih supplier, status (<strong>LUNAS</strong> / <strong>HUTANG TEMPO</strong>), lalu tambahkan produk, qty, harga beli, dan tanggal expired opsional.</li>
+          <li>Untuk melunasi faktur tempo, tekan tombol <strong>Bayar Tempo</strong> pada kartu faktur terkait.</li>
+        </ol>
+      </div>
+    </article>
+
+    <!-- 9. Pusat Peringatan -->
+    <article class="guide-card" id="peringatan" data-cat="inventori" data-keywords="peringatan stok kritis reorder order wa sales salah harga hpp expired fefo tarik">
+      <div class="phone-wrap">
+        <div class="phone-frame" onclick="openLightbox('images/09_inventory_alerts.png')">
+          <img src="images/09_inventory_alerts.png" alt="Pusat Peringatan Inventori" loading="lazy" />
+        </div>
+        <div class="zoom-hint">Ketuk gambar untuk memperbesar</div>
+      </div>
+      <div class="guide-body">
+        <span class="cat-tag tag-inventori">Inventori & Kulakan</span>
+        <h2>9. Pusat Peringatan: Re-Order WA, Salah Harga & FEFO</h2>
+        <p class="guide-summary">Satu layar dengan 3 tab pengaman bisnis untuk mencegah kehabisan barang, jual rugi karena HPP naik, dan barang kadaluarsa di rak.</p>
+        <div class="section-label">Cara Pakai</div>
+        <ol class="steps">
+          <li><strong>Tab Re-Order:</strong> Menampilkan barang di bawah batas minimum. Tekan <strong>ORDER WA</strong> untuk langsung mengirim format pesanan otomatis ke WhatsApp sales.</li>
+          <li><strong>Tab Salah Harga:</strong> Menampilkan produk dengan <code>Harga Jual &lt;= HPP</code>. Tekan <strong>Ubah Harga</strong> untuk langsung menaikkan harga jual.</li>
+          <li><strong>Tab FEFO:</strong> Mengelompokkan batch <em>Sudah Expired</em>, <em>Kritis (&lt;= 30 hari)</em>, dan <em>Waspada (&lt;= 60 hari)</em>. Tekan <strong>TARIK</strong> untuk memotong stok dan mencatat mutasi penarikan.</li>
+        </ol>
+      </div>
+    </article>
+
+    <!-- 10. Kartu Mutasi Stok -->
+    <article class="guide-card" id="mutasi-stok" data-cat="inventori" data-keywords="kartu mutasi stok buku stok riwayat masuk jual retur opname void export excel">
+      <div class="phone-wrap">
+        <div class="phone-frame" onclick="openLightbox('images/10_stock_mutation.png')">
+          <img src="images/10_stock_mutation.png" alt="Kartu Buku Mutasi Stok" loading="lazy" />
+        </div>
+        <div class="zoom-hint">Ketuk gambar untuk memperbesar</div>
+      </div>
+      <div class="guide-body">
+        <span class="cat-tag tag-inventori">Inventori & Kulakan</span>
+        <h2>10. Kartu / Buku Mutasi Stok & Export Excel</h2>
+        <p class="guide-summary">Audit penuh setiap pergerakan keluar-masuk barang (Stok Awal, Kulakan, Penjualan, Retur, Void, Stok Opname, dan Penarikan Expired) lengkap dengan sisa stok akhir per baris.</p>
+        <div class="section-label">Cara Pakai</div>
+        <ol class="steps">
+          <li>Pilih produk tertentu pada dropdown <strong>Filter Produk</strong> atau biarkan <strong>Semua Produk</strong>.</li>
+          <li>Atur rentang tanggal dan pilih chip jenis mutasi (<code>PURCHASE</code>, <code>SALE</code>, <code>RETURN</code>, <code>OPNAME_ADJUST</code>, dll).</li>
+          <li>Tekan ikon <strong>Download</strong> di kanan atas untuk mengekspor laporan mutasi ke file Excel (<code>.xlsx</code>) dan membagikannya.</li>
+        </ol>
+      </div>
+    </article>
+
+    <!-- 11. Mesin Promo -->
+    <article class="guide-card" id="mesin-promo" data-cat="promo" data-keywords="promo diskon otomatis beli gratis periode lokal tanggal">
+      <div class="phone-wrap">
+        <div class="phone-frame" onclick="openLightbox('images/11_promos.png')">
+          <img src="images/11_promos.png" alt="Mesin Promo dan Diskon" loading="lazy" />
+        </div>
+        <div class="zoom-hint">Ketuk gambar untuk memperbesar</div>
+      </div>
+      <div class="guide-body">
+        <span class="cat-tag tag-promo">Promo & Member</span>
+        <h2>11. Mesin Promo & Diskon Otomatis Berperiode</h2>
+        <p class="guide-summary">Menjalankan diskon otomatis di keranjang kasir untuk 3 skema: <strong>Diskon Produk Periode</strong> (% atau Rp), <strong>Beli X Gratis Y</strong>, dan <strong>Diskon Minimum Belanja</strong>. Promo otomatis nonaktif saat periode lokal berakhir.</p>
+        <div class="section-label">Cara Pakai</div>
+        <ol class="steps">
+          <li>Tekan tombol <strong>+ Buat Promo</strong>, ketik nama promo, lalu pilih skema promo.</li>
+          <li>Gunakan kolom pencarian produk target untuk memilih barang promo.</li>
+          <li>Tentukan nominal/persen diskon serta tanggal <strong>Mulai</strong> dan <strong>Akhir</strong> (mengikuti tanggal lokal perangkat), lalu simpan.</li>
+        </ol>
+      </div>
+    </article>
+
+    <!-- 12. Membership -->
+    <article class="guide-card" id="membership" data-cat="promo" data-keywords="member membership pelanggan poin loyalitas tukar hadiah voucher">
+      <div class="phone-wrap">
+        <div class="phone-frame" onclick="openLightbox('images/12_membership.png')">
+          <img src="images/12_membership.png" alt="Membership dan Poin Loyalitas" loading="lazy" />
+        </div>
+        <div class="zoom-hint">Ketuk gambar untuk memperbesar</div>
+      </div>
+      <div class="guide-body">
+        <span class="cat-tag tag-promo">Promo & Member</span>
+        <h2>12. Membership, Poin Loyalitas & Tukar Hadiah</h2>
+        <p class="guide-summary">Menjaga pelanggan tetap setia belanja di toko Anda. Setiap transaksi member otomatis menghasilkan poin (1 poin per Rp 10.000) yang dapat ditukar menjadi potongan nota atau hadiah barang.</p>
+        <div class="section-label">Cara Pakai</div>
+        <ol class="steps">
+          <li>Di tab <strong>Member</strong>, tekan <strong>+ Member Baru</strong> untuk mendaftarkan nama, nomor HP, dan kode member pelanggan.</li>
+          <li>Di tab <strong>Tukar Hadiah</strong>, tambahkan daftar voucher atau hadiah barang beserta syarat poinnya.</li>
+          <li>Saat kasir memilih member di Keranjang, poin otomatis bertambah setelah transaksi selesai atau langsung dipotong jika ditukar di kasir.</li>
+        </ol>
+      </div>
+    </article>
+
+    <!-- 13. Neraca Owner -->
+    <article class="guide-card" id="neraca-owner" data-cat="keamanan" data-keywords="neraca laporan keuangan laba rugi aset persediaan ekuitas fast moving dead stock excel">
+      <div class="phone-wrap">
+        <div class="phone-frame" onclick="openLightbox('images/13_owner_analytics.png')">
+          <img src="images/13_owner_analytics.png" alt="Neraca dan Analitik Owner" loading="lazy" />
+        </div>
+        <div class="zoom-hint">Ketuk gambar untuk memperbesar</div>
+      </div>
+      <div class="guide-body">
+        <span class="cat-tag tag-keamanan">Laporan & Keamanan</span>
+        <h2>13. Ringkasan Neraca Real-Time & Analitik Owner</h2>
+        <p class="guide-summary">Menyajikan kesehatan finansial toko setara POS Desktop: <strong>Aset Persediaan Stok (Stok x HPP)</strong>, <strong>Estimasi Kas Tunai</strong>, <strong>Utang Supplier Tempo</strong>, <strong>Estimasi Ekuitas Bersih</strong>, <strong>Top 15 Barang Terlaris</strong>, dan daftar <strong>Dead Stock</strong>.</p>
+        <div class="section-label">Cara Pakai</div>
+        <ol class="steps">
+          <li>Buka <strong>Neraca Owner</strong> dari Dashboard atau ikon gedung di layar <strong>Laporan</strong>.</li>
+          <li>Pindah antar tab <strong>Neraca</strong>, <strong>Top 15 Laris</strong>, dan <strong>Dead Stock</strong> untuk mengevaluasi stok yang mengendap.</li>
+          <li>Tekan ikon <strong>Download</strong> di kanan atas untuk mengekspor 3 sheet lengkap ke Excel (<code>.xlsx</code>).</li>
+        </ol>
+      </div>
+    </article>
+
+    <!-- 14. Cetak Label Barcode -->
+    <article class="guide-card" id="label-barcode" data-cat="inventori" data-keywords="cetak label barcode 58x40mm harga rak ean-13 pdf a4 kalibrasi thermal">
+      <div class="phone-wrap">
+        <div class="phone-frame" onclick="openLightbox('images/14_barcode_label.png')">
+          <img src="images/14_barcode_label.png" alt="Cetak Label Barcode 58x40mm" loading="lazy" />
+        </div>
+        <div class="zoom-hint">Ketuk gambar untuk memperbesar</div>
+      </div>
+      <div class="guide-body">
+        <span class="cat-tag tag-inventori">Inventori & Kulakan</span>
+        <h2>14. Cetak Label Barcode 58x40mm & Auto EAN-13</h2>
+        <p class="guide-summary">Membuat dan mencetak stiker barcode + harga rak untuk barang curah/tanpa barcode pabrik. Mendukung cetak langsung ke <strong>Printer Thermal 58mm</strong> maupun <strong>Export PDF A4 (18 label/lembar)</strong> dengan kalibrasi geser X/Y (mm).</p>
+        <div class="section-label">Cara Pakai</div>
+        <ol class="steps">
+          <li>Untuk barang tanpa barcode, buka <strong>Produk Baru / Edit Produk</strong> lalu tekan ikon tongkat ajaib (<strong>Auto EAN-13</strong>) untuk membuat barcode 13 digit valid.</li>
+          <li>Buka menu <strong>Label Barcode</strong>, tekan <code>+</code> untuk menentukan jumlah stiker tiap produk.</li>
+          <li>Sesuaikan slider <strong>Geser X / Y (mm)</strong> jika perlu kalibrasi kertas stiker, lalu tekan <strong>Thermal 58mm</strong> atau <strong>PDF A4 18-Up</strong>.</li>
+        </ol>
+      </div>
+    </article>
+
+    <!-- 15. Backup & Multi-User -->
+    <article class="guide-card" id="backup-rbac" data-cat="keamanan" data-keywords="backup restore database db share whatsapp drive multi user rbac supervisor kasir setting">
+      <div class="phone-wrap">
+        <div class="phone-frame" onclick="openLightbox('images/15_settings_backup.png')">
+          <img src="images/15_settings_backup.png" alt="Backup Restore dan Multi-User RBAC" loading="lazy" />
+        </div>
+        <div class="zoom-hint">Ketuk gambar untuk memperbesar</div>
+      </div>
+      <div class="guide-body">
+        <span class="cat-tag tag-keamanan">Laporan & Keamanan</span>
+        <h2>15. Backup & Restore 1-Klik serta Multi-User RBAC</h2>
+        <p class="guide-summary">Menjamin data toko 100% aman dari HP rusak/hilang dengan export <code>.db</code> ke Downloads/WhatsApp/Google Drive, auto-backup otomatis saat Tutup Shift (rotasi 7 file terakhir), restore dengan safety snapshot, serta manajemen banyak akun petugas.</p>
+        <div class="section-label">Cara Pakai</div>
+        <ol class="steps">
+          <li>Buka tab <strong>Setting</strong> lalu gulir ke kartu <strong>Backup & Restore Database 1-Klik</strong>.</li>
+          <li>Tekan <strong>Export .DB</strong> untuk menyimpan ke penyimpanan HP, atau <strong>Backup & Share</strong> untuk mengirim ke WhatsApp / Google Drive.</li>
+          <li>Tekan <strong>Restore Database dari File (.db)</strong> untuk memulihkan data (sistem otomatis membuat snapshot pengaman sebelum menimpa data aktif).</li>
+          <li>Tekan <strong>Manajemen Multi-User & RBAC</strong> untuk menambah atau menonaktifkan akun <strong>Owner</strong>, <strong>Supervisor</strong>, dan <strong>Kasir</strong>.</li>
+        </ol>
+      </div>
+    </article>
+
+    <!-- 16. Free Trial & Lisensi -->
+    <article class="guide-card" id="trial-lisensi" data-cat="keamanan" data-keywords="free trial 3 hari aktivasi lisensi seumur hidup kode perangkat whatsapp">
+      <div class="phone-wrap">
+        <div class="phone-frame" onclick="openLightbox('images/16_license_trial.png')">
+          <img src="images/16_license_trial.png" alt="Status Free Trial 3 Hari dan Aktivasi Lisensi" loading="lazy" />
+        </div>
+        <div class="zoom-hint">Ketuk gambar untuk memperbesar</div>
+      </div>
+      <div class="guide-body">
+        <span class="cat-tag tag-keamanan">Laporan & Keamanan</span>
+        <h2>16. Free Trial 3 Hari & Aktivasi Lisensi Permanen</h2>
+        <p class="guide-summary">Pengguna baru otomatis mendapatkan <strong>Free Trial 3 Hari Full Fitur</strong> tanpa batas produk maupun transaksi. Setelah 3 hari berakhir, seluruh data tetap tersimpan aman dan terbuka kembali permanen begitu kode aktivasi dimasukkan.</p>
+        <div class="section-label">Cara Aktivasi Permanen</div>
+        <ol class="steps">
+          <li>Buka halaman Aktivasi dari banner trial di Dashboard atau dari tab <strong>Setting</strong>.</li>
+          <li>Salin <strong>Kode Perangkat</strong> (<code>UMKM-XXXX-XXXX</code>) lalu tekan tombol <strong>Hubungi Admin via WhatsApp</strong>.</li>
+          <li>Masukkan kunci aktivasi (<code>ACT-XXXX-YYYY-ZZZZ</code>) yang diberikan admin, lalu tekan <strong>Aktivasi Sekarang</strong>.</li>
+        </ol>
+        <div class="tip-box warn"><strong>Perhatian:</strong> Jangan memundurkan tanggal/jam HP selama masa trial. Sistem proteksi otomatis akan mengunci masa trial jika terdeteksi manipulasi tanggal perangkat.</div>
+      </div>
+    </article>
+
+    <div class="empty-state" id="emptyState">
+      Tidak ditemukan modul yang cocok dengan kata kunci pencarian Anda.
+    </div>
+
+  </section>
+</main>
+
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <img id="lightboxImg" src="" alt="Preview Layar Penuh" />
+</div>
+
+<footer>
+  <strong>SIGER POS ANDROID PRO</strong> &mdash; Panduan Resmi Pengguna &amp; Daftar Fitur Lengkap (Offline-First Retail POS).
+</footer>
+
+<script>
+  const searchInput = document.getElementById('searchInput');
+  const pills = document.querySelectorAll('.pill');
+  const cards = document.querySelectorAll('.guide-card');
+  const emptyState = document.getElementById('emptyState');
+  let activeCat = 'all';
+
+  function applyFilter() {
+    const q = searchInput.value.trim().toLowerCase();
+    let visible = 0;
+    cards.forEach((card) => {
+      const cat = card.dataset.cat;
+      const text = (card.innerText + ' ' + (card.dataset.keywords || '')).toLowerCase();
+      const matchCat = activeCat === 'all' || cat === activeCat;
+      const matchQ = !q || text.includes(q);
+      const show = matchCat && matchQ;
+      card.classList.toggle('hidden', !show);
+      if (show) visible++;
+    });
+    emptyState.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  pills.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      pills.forEach((p) => p.classList.remove('active'));
+      btn.classList.add('active');
+      activeCat = btn.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  function openLightbox(src) {
+    document.getElementById('lightboxImg').src = src;
+    document.getElementById('lightbox').classList.add('open');
+  }
+  function closeLightbox() {
+    document.getElementById('lightbox').classList.remove('open');
+  }
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeLightbox();
+  });
+</script>
+</body>
+</html>
